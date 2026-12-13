@@ -3,77 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BV 下架商品 — 日本 Japan</title>
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee; }
-.header { background: #16213e; padding: 20px; text-align: center; border-bottom: 2px solid #0f3460; }
-.header h1 { font-size: 1.5em; color: #ff9800; }
-.header .meta { color: #888; font-size: 0.85em; margin-top: 5px; }
-.nav { display: flex; gap: 10px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.nav a { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.nav a.active { background: #ff9800; color: #fff; }
-.tabs { display: flex; gap: 5px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.tab { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.tab.active { background: #ff9800; color: #fff; }
-.sub-tabs { display: flex; gap: 5px; padding: 5px 20px 10px; background: #16213e; flex-wrap: wrap; }
-.sub-tab { padding: 5px 12px; border-radius: 15px; text-decoration: none; color: #888; background: #1a1a2e; font-size: 0.8em; }
-.sub-tab.active { background: #533483; color: #fff; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 15px; padding: 20px; }
-.card { background: #16213e; border-radius: 10px; overflow: hidden; border: 1px solid #333; cursor: pointer; opacity: 0.85; transition: opacity 0.2s; }
-.card:hover { opacity: 1; border-color: #ff9800; }
-.card img { width: 100%; height: 200px; object-fit: contain; background: #f5f5f5; filter: grayscale(30%); }
-.card .info { padding: 12px; }
-.card .name { font-weight: 600; font-size: 0.9em; }
-.card .color { color: #888; font-size: 0.8em; }
-.card .price { color: #ff9800; font-weight: 700; margin-top: 5px; }
-.card .dates { margin-top: 8px; font-size: 0.75em; color: #888; }
-.card .delisted-badge { background: #e94560; color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.7em; display: inline-block; margin-top: 5px; }
-.card .outlet-hint { color: #4caf50; font-size: 0.75em; margin-top: 5px; }
-.cat-header { padding: 15px 20px 5px; font-size: 1.1em; color: #ff9800; border-top: 1px solid #0f3460; }
-</style>
+<title>BV 下架商品 — 日本 · Bottega 庫存追蹤</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=3c03b314">
 </head>
-<body>
+<body class="page-delisted">
+<header class="site-top"><div class="wrap"><a class="brand" href="index.html"><b>BOTTEGA</b><span>庫存追蹤</span></a><nav class="nav" aria-label="主選單"><a href="index.html">商品目錄</a><a href="exclusive_jp.html">各國獨有</a><a href="events.html">活動情報</a><a href="compare.html">比價</a><a href="preorder_tw.html">預購</a><a href="delisted_tw.html" class="active">下架</a><a href="bespoke.html">訂製</a></nav></div></header>
+
 <div class="header">
-    <h1>🏷️ 下架商品（Outlet 候選）</h1>
-    <div class="meta">共 1680 件已下架商品 | 下架越久越可能出現在 Outlet</div>
-</div>
-<div class="nav">
-    <a href="index.html">📦 商品目錄</a>
-    <a href="delisted_tw.html" class="active">🏷️ 下架商品</a>
-    <a href="preorder_tw.html">🔖 預購商品</a>
-    <a href="compare.html">💱 比價</a>
-    <a href="bespoke.html">✨ 訂製服務</a>
+    <div class="eyebrow">Delisted · Outlet 候選</div>
+    <h1>日本已下架商品</h1>
+    <div class="meta">共 1680 件 · 下架越久，越可能出現在 Outlet</div>
 </div>
 <div class="tabs">
-    <a class="tab " href="delisted_tw.html">台灣 Taiwan</a>
-    <a class="tab active" href="delisted_jp.html">日本 Japan</a>
-    <a class="tab " href="delisted_es.html">西班牙 Spain</a>
+    <a class="tab " href="delisted_tw.html">台灣</a>
+    <a class="tab active" href="delisted_jp.html">日本</a>
+    <a class="tab " href="delisted_es.html">西班牙</a>
+    <a class="tab " href="delisted_mo.html">澳門</a>
 </div>
 <div class="sub-tabs">
     <a class="sub-tab " href="delisted_jp.html">全部</a>
-    <a class="sub-tab " href="delisted_jp_bags.html">👜 包包 Bags (340)</a>
-    <a class="sub-tab " href="delisted_jp_shoes.html">👠 鞋子 Shoes (259)</a>
-    <a class="sub-tab active" href="delisted_jp_rtw.html">👗 服裝 Clothing (210)</a>
-    <a class="sub-tab " href="delisted_jp_slg.html">👛 皮夾 Wallets (235)</a>
-    <a class="sub-tab " href="delisted_jp_jewellery.html">💎 珠寶 Jewellery (91)</a>
-    <a class="sub-tab " href="delisted_jp_accessories.html">💍 飾品 Accessories (213)</a>
-    <a class="sub-tab " href="delisted_jp_eyewear.html">🕶️ 眼鏡 Eyewear (66)</a>
-    <a class="sub-tab " href="delisted_jp_travel.html">🧳 旅行 Travel (51)</a>
-    <a class="sub-tab " href="delisted_jp_home.html">🏠 家居 Home (214)</a>
-    <a class="sub-tab " href="delisted_jp_other.html">🛍️ 其他 Other (1)</a>
+    <a class="sub-tab " href="delisted_jp_bags.html">包包 (340)</a>
+    <a class="sub-tab " href="delisted_jp_shoes.html">鞋子 (259)</a>
+    <a class="sub-tab active" href="delisted_jp_rtw.html">服裝 (210)</a>
+    <a class="sub-tab " href="delisted_jp_slg.html">皮夾 (235)</a>
+    <a class="sub-tab " href="delisted_jp_jewellery.html">珠寶 (91)</a>
+    <a class="sub-tab " href="delisted_jp_accessories.html">飾品 (213)</a>
+    <a class="sub-tab " href="delisted_jp_eyewear.html">眼鏡 (66)</a>
+    <a class="sub-tab " href="delisted_jp_travel.html">旅行 (51)</a>
+    <a class="sub-tab " href="delisted_jp_home.html">家居 (214)</a>
+    <a class="sub-tab " href="delisted_jp_other.html">其他 (1)</a>
 </div>
-<div class="search-bar" style="padding:10px 20px;background:#16213e;border-bottom:1px solid #0f3460;">
-  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()" style="width:100%;max-width:500px;padding:10px 15px;border-radius:25px;border:1px solid #333;background:#1a1a2e;color:#eee;font-size:0.9em;outline:none;">
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()">
 </div>
-<div class="filters" style="padding:10px 20px;background:#0f3460;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-  <label style="color:#aaa;font-size:0.8em;">💰 原價：</label>
-  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <span style="color:#888">—</span>
-  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <button onclick="clearFilters()" style="background:#1a1a2e;color:#aaa;border:none;padding:5px 12px;border-radius:5px;cursor:pointer;font-size:0.8em;">✕ 清除</button>
+<div class="filters">
+  <label>💰 原價：</label>
+  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()">
+  <span class="faint">—</span>
+  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()">
+  <button class="btn-ghost" onclick="clearFilters()">✕ 清除</button>
 </div>
-<div class="cat-header">👗 服裝 Clothing — 210 件</div>
+<div class="cat-header">服裝<small>210 件</small></div>
 <div class="grid">
 <div class="card" data-name="Compact Wool Flannel Dress sterling melange" data-price="500500" onclick="window.location='product/jp_A0009NV6YL01160.html'">
     <img src="https://bottega-veneta.dam.kering.com/asset/56ee2314-aec6-4512-8916-3d00fd0bbd92/Thumbnail/A0009NV6YL01160_A.jpg" alt="Compact Wool Flannel Dress" loading="lazy">
@@ -85,7 +60,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥250,250~350,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥250,250~350,350</div>
     </div>
 </div>
 <div class="card" data-name="Compact Wool Flannel Pants sterling melange" data-price="300300" onclick="window.location='product/jp_A002ZYV6YL01160.html'">
@@ -98,7 +73,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Cotton And Silk Toile Dress sea salt" data-price="440000" onclick="window.location='product/jp_A0009NV6ON09028.html'">
@@ -111,7 +86,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name="Shiny Cupro Skirt parchment" data-price="520300" onclick="window.location='product/jp_A007T3V6Z609107.html'">
@@ -124,7 +99,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥260,150~364,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥260,150~364,210</div>
     </div>
 </div>
 <div class="card" data-name="Silk And Viscose Toile Shirt solstice" data-price="320100" onclick="window.location='product/jp_A004PCV6NH08841.html'">
@@ -137,7 +112,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Silk And Viscose Toile Skirt solstice" data-price="380600" onclick="window.location='product/jp_A007T3V6NH08841.html'">
@@ -150,7 +125,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Poplin Shirt white" data-price="220000" onclick="window.location='product/jp_A007ONV6ND09000.html'">
@@ -163,7 +138,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Trench Coat sahara" data-price="839300" onclick="window.location='product/jp_A004RUV6KO02549.html'">
@@ -176,7 +151,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥419,650~587,510</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥419,650~587,510</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Pants double black" data-price="239800" onclick="window.location='product/jp_A003XTV66I01010.html'">
@@ -189,7 +164,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Merino Wool Rib Tank Top midnight blue" data-price="180400" onclick="window.location='product/jp_A009YQV6WH04071.html'">
@@ -202,7 +177,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥90,200~126,279</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥90,200~126,279</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Skirt double black" data-price="390500" onclick="window.location='product/jp_A009YVV66I01010.html'">
@@ -215,7 +190,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥195,250~273,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥195,250~273,350</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Leather Blouson tarragon" data-price="1998700" onclick="window.location='product/jp_A007KNV6WX03167.html'">
@@ -228,7 +203,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥999,350~1,399,090</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥999,350~1,399,090</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Leather Pants tarragon" data-price="1739100" onclick="window.location='product/jp_A007SUV6WX03167.html'">
@@ -241,7 +216,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥869,550~1,217,370</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥869,550~1,217,370</div>
     </div>
 </div>
 <div class="card" data-name="Wool Underpinning Cardigan  midnight blue" data-price="339900" onclick="window.location='product/jp_A005ECV71M04071.html'">
@@ -254,7 +229,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥169,950~237,929</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥169,950~237,929</div>
     </div>
 </div>
 <div class="card" data-name="Dark Indigo Wide Leg Jeans dark indigo" data-price="220000" onclick="window.location='product/jp_A003AHV70I04023.html'">
@@ -267,7 +242,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Satin Nylon Blouson tarragon" data-price="640200" onclick="window.location='product/jp_A000ZAV6C503167.html'">
@@ -280,7 +255,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥320,100~448,140</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥320,100~448,140</div>
     </div>
 </div>
 <div class="card" data-name="Wool Twill Pants tarragon" data-price="260700" onclick="window.location='product/jp_A002ZYV6YC03167.html'">
@@ -293,7 +268,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Medium Indigo Denim Jacket mid blue" data-price="479600" onclick="window.location='product/jp_A007O5V69P04300.html'">
@@ -306,7 +281,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥239,800~335,720</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥239,800~335,720</div>
     </div>
 </div>
 <div class="card" data-name="Medium Indigo Wide Leg Jeans mid blue" data-price="200200" onclick="window.location='product/jp_A003AHV69P04300.html'">
@@ -319,7 +294,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥100,100~140,140</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥100,100~140,140</div>
     </div>
 </div>
 <div class="card" data-name="Satin Nylon Blouson navy" data-price="380600" onclick="window.location='product/jp_A003XYV6C504121.html'">
@@ -332,7 +307,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Satin Nylon Cargo Pants navy" data-price="200200" onclick="window.location='product/jp_A003XXV6C504121.html'">
@@ -345,7 +320,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥100,100~140,140</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥100,100~140,140</div>
     </div>
 </div>
 <div class="card" data-name="Wool Polo Sweater midnight blue" data-price="270600" onclick="window.location='product/jp_A005BIV6UX04071.html'">
@@ -358,7 +333,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥135,300~189,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥135,300~189,420</div>
     </div>
 </div>
 <div class="card" data-name="Striped Cotton And Cupro Shirt rice/malachite" data-price="180400" onclick="window.location='product/jp_A009ZYV6Z109363.html'">
@@ -371,7 +346,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥90,200~126,279</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥90,200~126,279</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Gabardine Blouson dark juniper" data-price="559900" onclick="window.location='product/jp_A007EPV6Z003321.html'">
@@ -384,7 +359,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥279,950~391,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥279,950~391,930</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Poplin Shirt white" data-price="170500" onclick="window.location='product/jp_A00ADSV6ND09000.html'">
@@ -397,7 +372,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥85,250~119,349</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥85,250~119,349</div>
     </div>
 </div>
 <div class="card" data-name="Nylon And Cotton Quilted Gilet midnight blue" data-price="520300" onclick="window.location='product/jp_A003X1V6YR04071.html'">
@@ -410,7 +385,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥260,150~364,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥260,150~364,210</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Jersey T-Shirt white" data-price="70400" onclick="window.location='product/jp_A0054LV6GI09000.html'">
@@ -423,7 +398,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 98 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,200~49,280</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,200~49,280</div>
     </div>
 </div>
 <div class="card" data-name="Padded Wool Flannel Coat ardoise melange" data-price="839300" onclick="window.location='product/jp_A0004EV6XU01994.html'">
@@ -436,7 +411,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥419,650~587,510</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥419,650~587,510</div>
     </div>
 </div>
 <div class="card" data-name="Double Wool Sweater thunder" data-price="380600" onclick="window.location='product/jp_A003OJV6WO01230.html'">
@@ -449,7 +424,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Shiny Leather Padded Blouson double black" data-price="1379400" onclick="window.location='product/jp_A00A16V70W01010.html'">
@@ -462,7 +437,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥689,700~965,579</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥689,700~965,579</div>
     </div>
 </div>
 <div class="card" data-name="Viscose Jersey Top harbor gray" data-price="300300" onclick="window.location='product/jp_A007UTV6NJ01379.html'">
@@ -475,7 +450,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Crepe Viscose Jersey Dress harbor gray" data-price="540100" onclick="window.location='product/jp_A009XRV6NJ01379.html'">
@@ -488,7 +463,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥270,050~378,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥270,050~378,070</div>
     </div>
 </div>
 <div class="card" data-name="Cotton And Nylon Twill Puffer Jacket wenge" data-price="760100" onclick="window.location='product/jp_A00AF6V6YS02789.html'">
@@ -501,7 +476,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥380,050~532,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥380,050~532,070</div>
     </div>
 </div>
 <div class="card" data-name="Mohair And Silk Mikado Top rice" data-price="420200" onclick="window.location='product/jp_A003GVV6ZL09709.html'">
@@ -514,7 +489,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥210,100~294,140</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥210,100~294,140</div>
     </div>
 </div>
 <div class="card" data-name="Mohair And Silk Shirt rice" data-price="380600" onclick="window.location='product/jp_A003WBV6ZL09709.html'">
@@ -527,7 +502,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Fluffy Intrecciato Leather Pants pumice" data-price="2598200" onclick="window.location='product/jp_A005L7V72F01191.html'">
@@ -540,7 +515,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥1,299,100~1,818,740</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥1,299,100~1,818,740</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Jersey Rib Tank Top rice" data-price="80300" onclick="window.location='product/jp_A0072UV6ZW09709.html'">
@@ -553,7 +528,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥40,150~56,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥40,150~56,210</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Poplin Skirt hemp" data-price="260700" onclick="window.location='product/jp_A005MYV6ND02772.html'">
@@ -566,7 +541,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Dress double black" data-price="440000" onclick="window.location='product/jp_A007SWV66I01010.html'">
@@ -579,7 +554,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name="Wool Twill Skirt beige melange" data-price="440000" onclick="window.location='product/jp_A009YVV3F702611.html'">
@@ -592,7 +567,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Cardigan ardoise melange" data-price="380600" onclick="window.location='product/jp_A004ODV6WI01994.html'">
@@ -605,7 +580,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Shiny Leather Skirt pine forest" data-price="1139600" onclick="window.location='product/jp_A005BEV61D03143.html'">
@@ -618,7 +593,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥569,800~797,720</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥569,800~797,720</div>
     </div>
 </div>
 <div class="card" data-name="Shearling And Leather Blouson deep caramel/ivory" data-price="1519100" onclick="window.location='product/jp_A0046KV6WQ16705.html'">
@@ -631,7 +606,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥759,550~1,063,370</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥759,550~1,063,370</div>
     </div>
 </div>
 <div class="card" data-name="Suede Leather Sweater chocolate" data-price="959200" onclick="window.location='product/jp_A0048XV64Z08812.html'">
@@ -644,7 +619,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥479,600~671,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥479,600~671,440</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Mohair Toile Trousers light wenge mel" data-price="280500" onclick="window.location='product/jp_A001PEV6YJ02865.html'">
@@ -657,7 +632,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥140,250~196,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥140,250~196,350</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Mohair Toile Jacket light wenge mel" data-price="579700" onclick="window.location='product/jp_A003W8V6YJ02865.html'">
@@ -670,7 +645,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥289,850~405,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥289,850~405,790</div>
     </div>
 </div>
 <div class="card" data-name="Suede Leather Jacket deep moss" data-price="1279300" onclick="window.location='product/jp_852568V4LG03467.html'">
@@ -683,7 +658,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥639,650~895,510</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥639,650~895,510</div>
     </div>
 </div>
 <div class="card" data-name="Padded Leather Gilet  double black" data-price="1179200" onclick="window.location='product/jp_871345V70W01010.html'">
@@ -696,7 +671,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥589,600~825,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥589,600~825,440</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Coat sepia brown" data-price="1039500" onclick="window.location='product/jp_A003BRV6ZF02201.html'">
@@ -709,7 +684,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥519,750~727,650</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥519,750~727,650</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Gabardine Shirt dark juniper" data-price="359700" onclick="window.location='product/jp_A0040ZV7BG03321.html'">
@@ -722,7 +697,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥179,850~251,789</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥179,850~251,789</div>
     </div>
 </div>
 <div class="card" data-name="Cotton And Nylon Twill Puffer Jacket tarragon" data-price="899800" onclick="window.location='product/jp_A003WVV6YS03167.html'">
@@ -735,7 +710,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥449,900~629,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥449,900~629,860</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Blouson sepia brown" data-price="699600" onclick="window.location='product/jp_A007ENV6ZF02201.html'">
@@ -748,7 +723,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥349,800~489,719</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥349,800~489,719</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Hoodie dark slate melange" data-price="506000" onclick="window.location='product/jp_A005DNV70E01510.html'">
@@ -761,7 +736,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥253,000~354,200</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥253,000~354,200</div>
     </div>
 </div>
 <div class="card" data-name="Silk Taffeta Shirt gloss" data-price="320100" onclick="window.location='product/jp_A004E4V6D806150.html'">
@@ -774,7 +749,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Dark Indigo Denim Jacket dark indigo" data-price="320100" onclick="window.location='product/jp_A0055DV70I04023.html'">
@@ -787,7 +762,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Matte Silk Toile Shirt polar" data-price="280500" onclick="window.location='product/jp_A004E4V6ZK09236.html'">
@@ -800,7 +775,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥140,250~196,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥140,250~196,350</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Leather Blouson double black" data-price="949300" onclick="window.location='product/jp_A0054CV6Y601010.html'">
@@ -813,7 +788,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥474,650~664,510</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥474,650~664,510</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Sweater double black" data-price="440000" onclick="window.location='product/jp_A0057NV70E01010.html'">
@@ -826,7 +801,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name="Weathered Leather Coat double black" data-price="1359600" onclick="window.location='product/jp_A0046JV6M201010.html'">
@@ -839,7 +814,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥679,800~951,719</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥679,800~951,719</div>
     </div>
 </div>
 <div class="card" data-name="Striped Cotton And Cupro Shirt rice/malachite" data-price="190300" onclick="window.location='product/jp_A004E4V6Z109363.html'">
@@ -852,7 +827,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Weathered Leather Coat black/brown" data-price="2598200" onclick="window.location='product/jp_A0022PV6V601059.html'">
@@ -865,7 +840,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥1,299,100~1,818,740</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥1,299,100~1,818,740</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Leather Hooded Blouson dark navy" data-price="1898600" onclick="window.location='product/jp_873908V6Q404030.html'">
@@ -878,7 +853,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥949,300~1,329,020</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥949,300~1,329,020</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Jersey T-Shirt nightfall" data-price="152900" onclick="window.location='product/jp_838924V4N501468.html'">
@@ -891,7 +866,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥76,450~107,030</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥76,450~107,030</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Leather Jacket harbor gray" data-price="2198900" onclick="window.location='product/jp_A0061NV6WX01379.html'">
@@ -904,7 +879,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥1,099,450~1,539,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥1,099,450~1,539,230</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Jersey T-Shirt double black" data-price="140800" onclick="window.location='product/jp_A0073UV4N501010.html'">
@@ -917,7 +892,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥70,400~98,560</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥70,400~98,560</div>
     </div>
 </div>
 <div class="card" data-name="Shetland Wool Tank Top parchment" data-price="150700" onclick="window.location='product/jp_A009YNV6UW09107.html'">
@@ -930,7 +905,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 46 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,350~105,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,350~105,490</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Jacket double black" data-price="540100" onclick="window.location='product/jp_A002ZXV66I01010.html'">
@@ -943,7 +918,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 46 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥270,050~378,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥270,050~378,070</div>
     </div>
 </div>
 <div class="card" data-name="Wool Mohair Pants blue/gray melange" data-price="260700" onclick="window.location='product/jp_876661V6O204418.html'">
@@ -956,7 +931,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 35 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Viscose Fil Coupé Dress flash red" data-price="440000" onclick="window.location='product/jp_A007SWV71E06513.html'">
@@ -969,7 +944,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 35 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name="Suede Leather Blouson tobacco" data-price="1998700" onclick="window.location='product/jp_875155V6QU08207.html'">
@@ -982,7 +957,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 35 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥999,350~1,399,090</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥999,350~1,399,090</div>
     </div>
 </div>
 <div class="card" data-name="Wool Cotton Pants beige/light blue" data-price="280500" onclick="window.location='product/jp_876661V6NB02512.html'">
@@ -995,7 +970,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 35 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥140,250~196,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥140,250~196,350</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Pants midnight blue" data-price="370700" onclick="window.location='product/jp_A00795V70E04071.html'">
@@ -1008,7 +983,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 13 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥185,350~259,489</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥185,350~259,489</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Sweater midnight blue" data-price="440000" onclick="window.location='product/jp_A0057NV70E04071.html'">
@@ -1021,7 +996,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 13 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name="Medium Indigo Wide Leg Jeans mid blue" data-price="190300" onclick="window.location='product/jp_A00559V69P04300.html'">
@@ -1034,7 +1009,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Satin Nylon Blouson tarragon" data-price="380600" onclick="window.location='product/jp_A003XYV6C503167.html'">
@@ -1047,7 +1022,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Shetland Wool Toile Jacket ardoise melange" data-price="540100" onclick="window.location='product/jp_A003W8V6Y501994.html'">
@@ -1060,7 +1035,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥270,050~378,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥270,050~378,070</div>
     </div>
 </div>
 <div class="card" data-name="Shetland Wool Toile Pants ardoise melange" data-price="239800" onclick="window.location='product/jp_A001PEV6Y501994.html'">
@@ -1073,7 +1048,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Mohair Gabardine Jacket double black" data-price="620400" onclick="window.location='product/jp_A003W8V6YA01010.html'">
@@ -1086,7 +1061,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥310,200~434,280</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥310,200~434,280</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Pants double black" data-price="239800" onclick="window.location='product/jp_A001PEV66I01010.html'">
@@ -1099,7 +1074,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Check Wool Jacket ardoise/sterling mel" data-price="760100" onclick="window.location='product/jp_A004I0V6Y201983.html'">
@@ -1112,7 +1087,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥380,050~532,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥380,050~532,070</div>
     </div>
 </div>
 <div class="card" data-name="Merino Wool Rib Knit Sweater midnight blue" data-price="239800" onclick="window.location='product/jp_A00635V6WH04071.html'">
@@ -1125,7 +1100,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Weathered Leather Pants black/brown" data-price="1159400" onclick="window.location='product/jp_A005MHV6V601059.html'">
@@ -1138,7 +1113,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 75 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥579,700~811,580</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥579,700~811,580</div>
     </div>
 </div>
 <div class="card" data-name="Medium Indigo Straight Leg Jeans mid blue" data-price="239800" onclick="window.location='product/jp_A004RVV69P04300.html'">
@@ -1151,7 +1126,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 73 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Leather Hat black" data-price="220000" onclick="window.location='product/jp_821608V2JG01000.html'">
@@ -1164,7 +1139,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 21 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Shetland Wool Toile Dress ardoise melange" data-price="579700" onclick="window.location='product/jp_A0042NV6Y501994.html'">
@@ -1177,7 +1152,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 62 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥289,850~405,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥289,850~405,790</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Skirt double black" data-price="495000" onclick="window.location='product/jp_A009YCV66I01010.html'">
@@ -1190,7 +1165,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 62 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥247,500~346,500</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥247,500~346,500</div>
     </div>
 </div>
 <div class="card" data-name="Wool Rib Leggings double black" data-price="150700" onclick="window.location='product/jp_A003OFV6WN01010.html'">
@@ -1203,7 +1178,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 62 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,350~105,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,350~105,490</div>
     </div>
 </div>
 <div class="card" data-name="Cashmere Coat slate melange" data-price="1179200" onclick="window.location='product/jp_A00430V6E101509.html'">
@@ -1216,7 +1191,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 41 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥589,600~825,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥589,600~825,440</div>
     </div>
 </div>
 <div class="card" data-name="Wool Twill Dress midnight blue" data-price="495000" onclick="window.location='product/jp_A00A08V6Y704071.html'">
@@ -1229,7 +1204,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 41 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥247,500~346,500</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥247,500~346,500</div>
     </div>
 </div>
 <div class="card" data-name="Plissé Leather Coat double black" data-price="3718000" onclick="window.location='product/jp_A0046RV6XJ01010.html'">
@@ -1242,7 +1217,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 41 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥1,859,000~2,602,600</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥1,859,000~2,602,600</div>
     </div>
 </div>
 <div class="card" data-name="Shiny Leather Puffer Jacket pine forest" data-price="1898600" onclick="window.location='product/jp_A002K8V61D03143.html'">
@@ -1255,7 +1230,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 41 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥949,300~1,329,020</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥949,300~1,329,020</div>
     </div>
 </div>
 <div class="card" data-name="Plissé Satin Dress double black" data-price="500500" onclick="window.location='product/jp_A007HOV75N01010.html'">
@@ -1268,7 +1243,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 41 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥250,250~350,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥250,250~350,350</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Leather Skirt double black" data-price="1778700" onclick="window.location='product/jp_A005BSV6WX01010.html'">
@@ -1281,7 +1256,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 10 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥889,350~1,245,090</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥889,350~1,245,090</div>
     </div>
 </div>
 <div class="card" data-name="Weathered Leather Shirt black/brown" data-price="1179200" onclick="window.location='product/jp_A007T0V6V601059.html'">
@@ -1294,7 +1269,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 51 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥589,600~825,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥589,600~825,440</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Poplin Shirt white" data-price="380600" onclick="window.location='product/jp_A00A18V6ND09000.html'">
@@ -1307,7 +1282,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 51 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Shearling Blouson butter" data-price="1359600" onclick="window.location='product/jp_A002HXV6WS09311.html'">
@@ -1320,7 +1295,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 4 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥679,800~951,719</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥679,800~951,719</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Toile Top chalk" data-price="300300" onclick="window.location='product/jp_869475V6D109071.html'">
@@ -1333,7 +1308,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Mini Intreccio Suede Leather Skirt trench" data-price="1299100" onclick="window.location='product/jp_871537V6PE09742.html'">
@@ -1346,7 +1321,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥649,550~909,370</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥649,550~909,370</div>
     </div>
 </div>
 <div class="card" data-name="Printed Silk Twill Body midnight blue/chalk" data-price="479600" onclick="window.location='product/jp_875076V6PS04075.html'">
@@ -1359,7 +1334,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥239,800~335,720</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥239,800~335,720</div>
     </div>
 </div>
 <div class="card" data-name="Printed Silk Twill Culotte midnight blue/chalk" data-price="190300" onclick="window.location='product/jp_871852V6PS04075.html'">
@@ -1372,7 +1347,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Toile Top double black" data-price="300300" onclick="window.location='product/jp_869475V6D101010.html'">
@@ -1385,7 +1360,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Light Wool Twill Shorts double black" data-price="190300" onclick="window.location='product/jp_875204V6DB01010.html'">
@@ -1398,7 +1373,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cotton Jacket beige/light blue" data-price="520300" onclick="window.location='product/jp_871427V6NB02512.html'">
@@ -1411,7 +1386,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥260,150~364,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥260,150~364,210</div>
     </div>
 </div>
 <div class="card" data-name="Cotton And Silk Check Pajama Shirt blue/white/stone" data-price="280500" onclick="window.location='product/jp_862131V6OO04493.html'">
@@ -1424,7 +1399,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥140,250~196,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥140,250~196,350</div>
     </div>
 </div>
 <div class="card" data-name="Cotton And Silk Check Shorts blue/white/stone" data-price="190300" onclick="window.location='product/jp_851389V6OO04493.html'">
@@ -1437,7 +1412,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Crochet Polo midnight blue" data-price="260700" onclick="window.location='product/jp_A000HIV6M504071.html'">
@@ -1450,7 +1425,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Sky Bleached Wide Leg Denim Shorts  light bleach" data-price="160600" onclick="window.location='product/jp_861564V69R04946.html'">
@@ -1463,7 +1438,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥80,300~112,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥80,300~112,420</div>
     </div>
 </div>
 <div class="card" data-name="Sky Bleached Denim Overshirt light bleach" data-price="220000" onclick="window.location='product/jp_862579V69R04946.html'">
@@ -1476,7 +1451,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Sky Bleached Wide Leg Jeans light bleach" data-price="190300" onclick="window.location='product/jp_859749V69R04946.html'">
@@ -1489,7 +1464,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Cotton Poplin Shirt oxford blue" data-price="320100" onclick="window.location='product/jp_852469V6CX04052.html'">
@@ -1502,7 +1477,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Technical Blouson desert taupe" data-price="300300" onclick="window.location='product/jp_873925V6OB02188.html'">
@@ -1515,7 +1490,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Technical Shorts desert taupe" data-price="190300" onclick="window.location='product/jp_876040V6OB02188.html'">
@@ -1528,7 +1503,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Soft Wool Check Top chalk/carrubo/blue" data-price="380600" onclick="window.location='product/jp_869475V6NG02951.html'">
@@ -1541,7 +1516,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 96 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cotton Jacket beige/light blue" data-price="579700" onclick="window.location='product/jp_851565V6NB02512.html'">
@@ -1554,7 +1529,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 95 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥289,850~405,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥289,850~405,790</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Toile Cargo Shorts stucco" data-price="190300" onclick="window.location='product/jp_862104V6D202341.html'">
@@ -1567,7 +1542,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 95 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Silk Knit Top prosecco" data-price="220000" onclick="window.location='product/jp_873890V6M301326.html'">
@@ -1580,7 +1555,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 84 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Silk Double Knit Skirt prosecco/chalk" data-price="300300" onclick="window.location='product/jp_873893V6NA01331.html'">
@@ -1593,7 +1568,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 84 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cotton Pants beige/light blue" data-price="239800" onclick="window.location='product/jp_863688V6NB02512.html'">
@@ -1606,7 +1581,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 84 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Silk Double Knit Cardigan midnight blue/chalk" data-price="437800" onclick="window.location='product/jp_873930V6MY04073.html'">
@@ -1619,7 +1594,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥218,900~306,460</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥218,900~306,460</div>
     </div>
 </div>
 <div class="card" data-name="Silk Double Knit Skirt midnight blue/chalk" data-price="300300" onclick="window.location='product/jp_873893V6NA04073.html'">
@@ -1632,7 +1607,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Suede Leather Shirt crave" data-price="1239700" onclick="window.location='product/jp_871530V64Z06124.html'">
@@ -1645,7 +1620,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥619,850~867,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥619,850~867,790</div>
     </div>
 </div>
 <div class="card" data-name="Suede Leather Skirt crave" data-price="1139600" onclick="window.location='product/jp_873561V64Z06124.html'">
@@ -1658,7 +1633,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥569,800~797,720</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥569,800~797,720</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Trench Coat sahara" data-price="760100" onclick="window.location='product/jp_874798V6KO02549.html'">
@@ -1671,7 +1646,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥380,050~532,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥380,050~532,070</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Gabardine Skirt double black" data-price="239800" onclick="window.location='product/jp_A003NEV6NP01010.html'">
@@ -1684,7 +1659,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Light Wool Toile Blouse camel melange" data-price="320100" onclick="window.location='product/jp_861751V6O602605.html'">
@@ -1697,7 +1672,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Light Wool Toile Skirt camel melange" data-price="559900" onclick="window.location='product/jp_873913V6O602605.html'">
@@ -1710,7 +1685,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥279,950~391,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥279,950~391,930</div>
     </div>
 </div>
 <div class="card" data-name="Wool Twill Shirt double black" data-price="260700" onclick="window.location='product/jp_869829V6DB01010.html'">
@@ -1723,7 +1698,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Gabardine Skirt double black" data-price="260700" onclick="window.location='product/jp_873834V6NP01010.html'">
@@ -1736,7 +1711,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Crepe Viscose Jersey Dress double black" data-price="640200" onclick="window.location='product/jp_871540V6NJ01010.html'">
@@ -1749,7 +1724,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥320,100~448,140</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥320,100~448,140</div>
     </div>
 </div>
 <div class="card" data-name="Fluid Silk Satin Dress double black" data-price="1359600" onclick="window.location='product/jp_874803V6BD01010.html'">
@@ -1762,7 +1737,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥679,800~951,719</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥679,800~951,719</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Toile Shirt stucco" data-price="170500" onclick="window.location='product/jp_874227V6D202341.html'">
@@ -1775,7 +1750,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥85,250~119,349</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥85,250~119,349</div>
     </div>
 </div>
 <div class="card" data-name="Light Wool Toile Hooded Shirt light gray melange" data-price="297000" onclick="window.location='product/jp_871162V6O608531.html'">
@@ -1788,7 +1763,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥148,500~207,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥148,500~207,900</div>
     </div>
 </div>
 <div class="card" data-name="Light Wool Toile Pants light gray melange" data-price="220000" onclick="window.location='product/jp_859298V6O608531.html'">
@@ -1801,7 +1776,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Poplin Shirt blue shirt" data-price="160600" onclick="window.location='product/jp_871218V6CV04105.html'">
@@ -1814,7 +1789,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥80,300~112,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥80,300~112,420</div>
     </div>
 </div>
 <div class="card" data-name="Suede Leather Jacket gray seal" data-price="980100" onclick="window.location='product/jp_871347V4LG01796.html'">
@@ -1827,7 +1802,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥490,050~686,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥490,050~686,070</div>
     </div>
 </div>
 <div class="card" data-name="Suede Leather Pants gray seal" data-price="959200" onclick="window.location='product/jp_871346V4LG01796.html'">
@@ -1840,7 +1815,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 78 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥479,600~671,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥479,600~671,440</div>
     </div>
 </div>
 <div class="card" data-name="Leather Shorts intense carrubo" data-price="660000" onclick="window.location='product/jp_863012V68F02135.html'">
@@ -1853,7 +1828,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 47 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥330,000~461,999</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥330,000~461,999</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Intrecciato Shorts bone" data-price="779900" onclick="window.location='product/jp_875324V6SJ09267.html'">
@@ -1866,7 +1841,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 47 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥389,950~545,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥389,950~545,930</div>
     </div>
 </div>
 <div class="card" data-name="Wool Underpinning Cardigan  medium gray melange" data-price="339900" onclick="window.location='product/jp_A005ECV71M08647.html'">
@@ -1879,7 +1854,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 20 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥169,950~237,929</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥169,950~237,929</div>
     </div>
 </div>
 <div class="card" data-name="Printed Silk Shirt parchment/peach/blue" data-price="320100" onclick="window.location='product/jp_A003WBV73Q09061.html'">
@@ -1892,7 +1867,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 20 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Cashmere Sweater lapis" data-price="320100" onclick="window.location='product/jp_A00A6WV7BF04582.html'">
@@ -1905,7 +1880,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 20 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Blouson white" data-price="579700" onclick="window.location='product/jp_869436V6KO09000.html'">
@@ -1918,7 +1893,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 76 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥289,850~405,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥289,850~405,790</div>
     </div>
 </div>
 <div class="card" data-name="Light Chambray Straight Jeans light bleach" data-price="190300" onclick="window.location='product/jp_862816V6SI04946.html'">
@@ -1931,7 +1906,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 64 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Silk Twill Shirt white" data-price="380600" onclick="window.location='product/jp_871457V6M809000.html'">
@@ -1944,7 +1919,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 64 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Toile Pants parchment" data-price="260700" onclick="window.location='product/jp_875274V6D109107.html'">
@@ -1957,7 +1932,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 58 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Prince Of Wales Wool Jacket silt/stucco melange" data-price="699600" onclick="window.location='product/jp_A0024VV6NC02207.html'">
@@ -1970,7 +1945,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 58 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥349,800~489,719</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥349,800~489,719</div>
     </div>
 </div>
 <div class="card" data-name="Prince Of Wales Wool Shorts silt/stucco melange" data-price="190300" onclick="window.location='product/jp_871844V6NC02207.html'">
@@ -1983,7 +1958,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 58 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,150~133,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,150~133,210</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Trench Coat sahara" data-price="959200" onclick="window.location='product/jp_871388V6KO02549.html'">
@@ -1996,7 +1971,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 49 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥479,600~671,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥479,600~671,440</div>
     </div>
 </div>
 <div class="card" data-name="Floral Lace Dress parchment" data-price="540100" onclick="window.location='product/jp_873841V6NI09107.html'">
@@ -2009,7 +1984,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 49 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥270,050~378,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥270,050~378,070</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Cotton Poplin Shorts oxford blue" data-price="300300" onclick="window.location='product/jp_871556V6CX04052.html'">
@@ -2022,7 +1997,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 49 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Technical Hooded Blouson dark navy" data-price="380600" onclick="window.location='product/jp_869426V6OB04030.html'">
@@ -2035,7 +2010,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 49 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Technical Shorts dark navy" data-price="0" onclick="window.location='product/jp_876040V6OB04030.html'">
@@ -2061,7 +2036,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥140,250~196,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥140,250~196,350</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Poplin Pinstripes Shirt white/blue" data-price="300300" onclick="window.location='product/jp_861970V6OG09006.html'">
@@ -2074,7 +2049,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 47 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Light Cotton Trench Coat  sahara" data-price="759000" onclick="window.location='product/jp_871316V6KO02549.html'">
@@ -2087,7 +2062,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 47 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥379,500~531,300</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥379,500~531,300</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Jacket double black" data-price="500500" onclick="window.location='product/jp_871427V66I01010.html'">
@@ -2100,7 +2075,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 36 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥250,250~350,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥250,250~350,350</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Pants double black" data-price="0" onclick="window.location='product/jp_871847V66I01010.html'">
@@ -2126,7 +2101,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 36 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥140,250~196,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥140,250~196,350</div>
     </div>
 </div>
 <div class="card" data-name="Crepe Viscose Jersey Dress double black" data-price="699600" onclick="window.location='product/jp_876819V6NJ01010.html'">
@@ -2139,7 +2114,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 36 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥349,800~489,719</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥349,800~489,719</div>
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Dress chalk" data-price="459800" onclick="window.location='product/jp_A00132V6D109071.html'">
@@ -2152,7 +2127,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 36 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥229,900~321,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥229,900~321,860</div>
     </div>
 </div>
 <div class="card" data-name="Technical Pants  dark navy" data-price="220000" onclick="window.location='product/jp_854174V6OB04030.html'">
@@ -2165,7 +2140,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 36 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Mohair Trench Coat blue/gray melange" data-price="959200" onclick="window.location='product/jp_875139V6O204418.html'">
@@ -2178,7 +2153,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥479,600~671,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥479,600~671,440</div>
     </div>
 </div>
 <div class="card" data-name="Fluid Silk And Viscose Shirt  midnight blue" data-price="280500" onclick="window.location='product/jp_871458V6NH04071.html'">
@@ -2191,7 +2166,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥140,250~196,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥140,250~196,350</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Mohair Jacket blue/gray melange" data-price="559900" onclick="window.location='product/jp_871422V6O204418.html'">
@@ -2204,7 +2179,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥279,950~391,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥279,950~391,930</div>
     </div>
 </div>
 <div class="card" data-name="Light Wool Toile Blouse blue shirt melange" data-price="320100" onclick="window.location='product/jp_861751V6O604274.html'">
@@ -2217,7 +2192,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Silk Satin Top chalk" data-price="559900" onclick="window.location='product/jp_859168V6OA09071.html'">
@@ -2230,7 +2205,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥279,950~391,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥279,950~391,930</div>
     </div>
 </div>
 <div class="card" data-name="Fluid Silk Satin Top  double black" data-price="779900" onclick="window.location='product/jp_871550V6BD01010.html'">
@@ -2243,7 +2218,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥389,950~545,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥389,950~545,930</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Toile Cargo Pants stucco" data-price="239800" onclick="window.location='product/jp_862103V6D202341.html'">
@@ -2256,7 +2231,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Mohair Pants desert/gray melange" data-price="418000" onclick="window.location='product/jp_870467V6O202527.html'">
@@ -2269,7 +2244,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥209,000~292,600</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥209,000~292,600</div>
     </div>
 </div>
 <div class="card" data-name="Macro Intreccio Cotton Shirt wader green" data-price="253000" onclick="window.location='product/jp_874123V6D203476.html'">
@@ -2282,7 +2257,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥126,500~177,100</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥126,500~177,100</div>
     </div>
 </div>
 <div class="card" data-name="Macro Intreccio Cotton Shorts wader green" data-price="0" onclick="window.location='product/jp_874118V6D203476.html'">
@@ -2308,7 +2283,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥210,100~294,140</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥210,100~294,140</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Mohair Blouson desert/gray melange" data-price="599500" onclick="window.location='product/jp_871290V6O202527.html'">
@@ -2321,7 +2296,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥299,750~419,650</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥299,750~419,650</div>
     </div>
 </div>
 <div class="card" data-name="Mohair And Wool Jacket  double black" data-price="839300" onclick="window.location='product/jp_871226V6OF01010.html'">
@@ -2334,7 +2309,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥419,650~587,510</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥419,650~587,510</div>
     </div>
 </div>
 <div class="card" data-name="Mohair And Wool Pants double black" data-price="239800" onclick="window.location='product/jp_874971V6OF01010.html'">
@@ -2347,7 +2322,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Poplin Shirt white" data-price="300300" onclick="window.location='product/jp_871219V6CV09000.html'">
@@ -2360,7 +2335,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥150,150~210,210</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥150,150~210,210</div>
     </div>
 </div>
 <div class="card" data-name="Cotton And Silk Pants parchment" data-price="440000" onclick="window.location='product/jp_871341V6ON09107.html'">
@@ -2373,7 +2348,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name=" Leather Blouson wader green" data-price="1179200" onclick="window.location='product/jp_875124V64W03476.html'">
@@ -2386,7 +2361,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥589,600~825,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥589,600~825,440</div>
     </div>
 </div>
 <div class="card" data-name="Leather Pants  wader green" data-price="1100000" onclick="window.location='product/jp_871348V64W03476.html'">
@@ -2399,7 +2374,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 30 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥550,000~770,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥550,000~770,000</div>
     </div>
 </div>
 <div class="card" data-name="Papery Leather Blouson ebony" data-price="1159400" onclick="window.location='product/jp_871516V5BW02046.html'">
@@ -2412,7 +2387,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 18 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥579,700~811,580</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥579,700~811,580</div>
     </div>
 </div>
 <div class="card" data-name="Shiny Leather Blouson wader green" data-price="1239700" onclick="window.location='product/jp_874736V61D03476.html'">
@@ -2425,7 +2400,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 17 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥619,850~867,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥619,850~867,790</div>
     </div>
 </div>
 <div class="card" data-name="Shiny Leather Pants wader green" data-price="980100" onclick="window.location='product/jp_871519V61D03476.html'">
@@ -2438,7 +2413,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 17 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥490,050~686,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥490,050~686,070</div>
     </div>
 </div>
 <div class="card" data-name="Silk Double Knit Cardigan prosecco/chalk" data-price="437800" onclick="window.location='product/jp_873930V6MY01331.html'">
@@ -2451,7 +2426,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 5 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥218,900~306,460</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥218,900~306,460</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Poplin Shirt prosecco/brown/white" data-price="239800" onclick="window.location='product/jp_869829V6S902123.html'">
@@ -2464,7 +2439,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 5 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Sky Bleached Wide Leg Jeans light bleach" data-price="200200" onclick="window.location='product/jp_862817V69R04946.html'">
@@ -2477,7 +2452,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 5 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥100,100~140,140</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥100,100~140,140</div>
     </div>
 </div>
 <div class="card" data-name="Silk Twill Shirt Dress oxford blue" data-price="779900" onclick="window.location='product/jp_873843V6M804052.html'">
@@ -2490,7 +2465,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 5 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥389,950~545,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥389,950~545,930</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Leather Blouson pearl gray" data-price="0" onclick="window.location='product/jp_873908V6Q401427.html'">
@@ -2516,7 +2491,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 5 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥270,050~378,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥270,050~378,070</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Crochet Sweater chalk/midnight blue" data-price="260700" onclick="window.location='product/jp_871867V6M509123.html'">
@@ -2529,7 +2504,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 5 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Cashmere T-Shirt chalk" data-price="320100" onclick="window.location='product/jp_A002SGV4B709071.html'">
@@ -2542,7 +2517,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 0 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Silk And Nylon Trench Coat dark carrubo" data-price="759000" onclick="window.location='product/jp_859441V6C102608.html'">
@@ -2555,7 +2530,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥379,500~531,300</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥379,500~531,300</div>
     </div>
 </div>
 <div class="card" data-name="Light Cotton Jacket sahara" data-price="559900" onclick="window.location='product/jp_852530V6KO02549.html'">
@@ -2568,7 +2543,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥279,950~391,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥279,950~391,930</div>
     </div>
 </div>
 <div class="card" data-name="Light Cotton Pants sahara" data-price="239800" onclick="window.location='product/jp_863401V6KO02549.html'">
@@ -2581,7 +2556,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cotton Jacket linen melange" data-price="599500" onclick="window.location='product/jp_862216V6DG02159.html'">
@@ -2594,7 +2569,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥299,750~419,650</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥299,750~419,650</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cotton Pants linen melange" data-price="239800" onclick="window.location='product/jp_851380V6DG02159.html'">
@@ -2607,7 +2582,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Striped Poplin Shirt fountain/blue" data-price="0" onclick="window.location='product/jp_862125V6EF04634.html'">
@@ -2633,7 +2608,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Wool Melange Blouson stone melange" data-price="699600" onclick="window.location='product/jp_861962V6DE01105.html'">
@@ -2646,7 +2621,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥349,800~489,719</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥349,800~489,719</div>
     </div>
 </div>
 <div class="card" data-name="Wool Melange Pants stone melange" data-price="269500" onclick="window.location='product/jp_851380V6DE01105.html'">
@@ -2659,7 +2634,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥134,750~188,650</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥134,750~188,650</div>
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Shorts double black" data-price="0" onclick="window.location='product/jp_851389V6DH01010.html'">
@@ -2685,7 +2660,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥689,700~965,579</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥689,700~965,579</div>
     </div>
 </div>
 <div class="card" data-name="Wool Gabardine Dress parchment" data-price="999900" onclick="window.location='product/jp_868891V6DD09107.html'">
@@ -2698,7 +2673,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥499,950~699,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥499,950~699,930</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Linen Melange Jacket pink/carrubo mel" data-price="579700" onclick="window.location='product/jp_861430V6DL05117.html'">
@@ -2711,7 +2686,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥289,850~405,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥289,850~405,790</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Linen Pants pink/carrubo mel" data-price="220000" onclick="window.location='product/jp_856110V6DL05117.html'">
@@ -2724,7 +2699,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥110,000~154,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥110,000~154,000</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Oxford Belted Shirt pale blue/white" data-price="239800" onclick="window.location='product/jp_861467V6CW08976.html'">
@@ -2737,7 +2712,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Cotton Pants linen melange" data-price="320100" onclick="window.location='product/jp_866704V6DG02159.html'">
@@ -2750,7 +2725,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥160,050~224,070</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥160,050~224,070</div>
     </div>
 </div>
 <div class="card" data-name="Semi Shiny Leather Trench rubber" data-price="0" onclick="window.location='product/jp_866183V61D07723.html'">
@@ -2776,7 +2751,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥289,850~405,790</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥289,850~405,790</div>
     </div>
 </div>
 <div class="card" data-name="Cotton Twill Shirt prairie" data-price="239800" onclick="window.location='product/jp_868895V2T102704.html'">
@@ -2789,7 +2764,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Cotton And Silk Gabardine Skirt desert taupe" data-price="359700" onclick="window.location='product/jp_858422V6CM02188.html'">
@@ -2802,7 +2777,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥179,850~251,789</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥179,850~251,789</div>
     </div>
 </div>
 </div>
@@ -2833,5 +2808,15 @@ function clearFilters() {
     ['searchInput','priceMin','priceMax'].forEach(id => { const el = document.getElementById(id); if(el) el.value=''; });
     applyFilters();
 }
+</script>
+<footer class="site-foot">資料更新 2026-12-13 23:15 · 價格與庫存以官網為準</footer>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(function () {
+    var t = b.textContent; b.textContent = '已複製'; setTimeout(function () { b.textContent = t; }, 1200);
+  });
+});
 </script>
 </body></html>

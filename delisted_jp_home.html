@@ -3,77 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BV 下架商品 — 日本 Japan</title>
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee; }
-.header { background: #16213e; padding: 20px; text-align: center; border-bottom: 2px solid #0f3460; }
-.header h1 { font-size: 1.5em; color: #ff9800; }
-.header .meta { color: #888; font-size: 0.85em; margin-top: 5px; }
-.nav { display: flex; gap: 10px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.nav a { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.nav a.active { background: #ff9800; color: #fff; }
-.tabs { display: flex; gap: 5px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.tab { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.tab.active { background: #ff9800; color: #fff; }
-.sub-tabs { display: flex; gap: 5px; padding: 5px 20px 10px; background: #16213e; flex-wrap: wrap; }
-.sub-tab { padding: 5px 12px; border-radius: 15px; text-decoration: none; color: #888; background: #1a1a2e; font-size: 0.8em; }
-.sub-tab.active { background: #533483; color: #fff; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 15px; padding: 20px; }
-.card { background: #16213e; border-radius: 10px; overflow: hidden; border: 1px solid #333; cursor: pointer; opacity: 0.85; transition: opacity 0.2s; }
-.card:hover { opacity: 1; border-color: #ff9800; }
-.card img { width: 100%; height: 200px; object-fit: contain; background: #f5f5f5; filter: grayscale(30%); }
-.card .info { padding: 12px; }
-.card .name { font-weight: 600; font-size: 0.9em; }
-.card .color { color: #888; font-size: 0.8em; }
-.card .price { color: #ff9800; font-weight: 700; margin-top: 5px; }
-.card .dates { margin-top: 8px; font-size: 0.75em; color: #888; }
-.card .delisted-badge { background: #e94560; color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.7em; display: inline-block; margin-top: 5px; }
-.card .outlet-hint { color: #4caf50; font-size: 0.75em; margin-top: 5px; }
-.cat-header { padding: 15px 20px 5px; font-size: 1.1em; color: #ff9800; border-top: 1px solid #0f3460; }
-</style>
+<title>BV 下架商品 — 日本 · Bottega 庫存追蹤</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=3c03b314">
 </head>
-<body>
+<body class="page-delisted">
+<header class="site-top"><div class="wrap"><a class="brand" href="index.html"><b>BOTTEGA</b><span>庫存追蹤</span></a><nav class="nav" aria-label="主選單"><a href="index.html">商品目錄</a><a href="exclusive_jp.html">各國獨有</a><a href="events.html">活動情報</a><a href="compare.html">比價</a><a href="preorder_tw.html">預購</a><a href="delisted_tw.html" class="active">下架</a><a href="bespoke.html">訂製</a></nav></div></header>
+
 <div class="header">
-    <h1>🏷️ 下架商品（Outlet 候選）</h1>
-    <div class="meta">共 1680 件已下架商品 | 下架越久越可能出現在 Outlet</div>
-</div>
-<div class="nav">
-    <a href="index.html">📦 商品目錄</a>
-    <a href="delisted_tw.html" class="active">🏷️ 下架商品</a>
-    <a href="preorder_tw.html">🔖 預購商品</a>
-    <a href="compare.html">💱 比價</a>
-    <a href="bespoke.html">✨ 訂製服務</a>
+    <div class="eyebrow">Delisted · Outlet 候選</div>
+    <h1>日本已下架商品</h1>
+    <div class="meta">共 1680 件 · 下架越久，越可能出現在 Outlet</div>
 </div>
 <div class="tabs">
-    <a class="tab " href="delisted_tw.html">台灣 Taiwan</a>
-    <a class="tab active" href="delisted_jp.html">日本 Japan</a>
-    <a class="tab " href="delisted_es.html">西班牙 Spain</a>
+    <a class="tab " href="delisted_tw.html">台灣</a>
+    <a class="tab active" href="delisted_jp.html">日本</a>
+    <a class="tab " href="delisted_es.html">西班牙</a>
+    <a class="tab " href="delisted_mo.html">澳門</a>
 </div>
 <div class="sub-tabs">
     <a class="sub-tab " href="delisted_jp.html">全部</a>
-    <a class="sub-tab " href="delisted_jp_bags.html">👜 包包 Bags (340)</a>
-    <a class="sub-tab " href="delisted_jp_shoes.html">👠 鞋子 Shoes (259)</a>
-    <a class="sub-tab " href="delisted_jp_rtw.html">👗 服裝 Clothing (210)</a>
-    <a class="sub-tab " href="delisted_jp_slg.html">👛 皮夾 Wallets (235)</a>
-    <a class="sub-tab " href="delisted_jp_jewellery.html">💎 珠寶 Jewellery (91)</a>
-    <a class="sub-tab " href="delisted_jp_accessories.html">💍 飾品 Accessories (213)</a>
-    <a class="sub-tab " href="delisted_jp_eyewear.html">🕶️ 眼鏡 Eyewear (66)</a>
-    <a class="sub-tab " href="delisted_jp_travel.html">🧳 旅行 Travel (51)</a>
-    <a class="sub-tab active" href="delisted_jp_home.html">🏠 家居 Home (214)</a>
-    <a class="sub-tab " href="delisted_jp_other.html">🛍️ 其他 Other (1)</a>
+    <a class="sub-tab " href="delisted_jp_bags.html">包包 (340)</a>
+    <a class="sub-tab " href="delisted_jp_shoes.html">鞋子 (259)</a>
+    <a class="sub-tab " href="delisted_jp_rtw.html">服裝 (210)</a>
+    <a class="sub-tab " href="delisted_jp_slg.html">皮夾 (235)</a>
+    <a class="sub-tab " href="delisted_jp_jewellery.html">珠寶 (91)</a>
+    <a class="sub-tab " href="delisted_jp_accessories.html">飾品 (213)</a>
+    <a class="sub-tab " href="delisted_jp_eyewear.html">眼鏡 (66)</a>
+    <a class="sub-tab " href="delisted_jp_travel.html">旅行 (51)</a>
+    <a class="sub-tab active" href="delisted_jp_home.html">家居 (214)</a>
+    <a class="sub-tab " href="delisted_jp_other.html">其他 (1)</a>
 </div>
-<div class="search-bar" style="padding:10px 20px;background:#16213e;border-bottom:1px solid #0f3460;">
-  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()" style="width:100%;max-width:500px;padding:10px 15px;border-radius:25px;border:1px solid #333;background:#1a1a2e;color:#eee;font-size:0.9em;outline:none;">
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()">
 </div>
-<div class="filters" style="padding:10px 20px;background:#0f3460;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-  <label style="color:#aaa;font-size:0.8em;">💰 原價：</label>
-  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <span style="color:#888">—</span>
-  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <button onclick="clearFilters()" style="background:#1a1a2e;color:#aaa;border:none;padding:5px 12px;border-radius:5px;cursor:pointer;font-size:0.8em;">✕ 清除</button>
+<div class="filters">
+  <label>💰 原價：</label>
+  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()">
+  <span class="faint">—</span>
+  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()">
+  <button class="btn-ghost" onclick="clearFilters()">✕ 清除</button>
 </div>
-<div class="cat-header">🏠 家居 Home — 214 件</div>
+<div class="cat-header">家居<small>214 件</small></div>
 <div class="grid">
 <div class="card" data-name="Cashmere Blanket With Intreccio Motif grey" data-price="440000" onclick="window.location='product/jp_798326V4KA01030.html'">
     <img src="https://bottega-veneta.dam.kering.com/m/3a62ea17393fc1e5/Thumbnail-798326V4KA01030_A.jpg" alt="Cashmere Blanket With Intreccio Motif" loading="lazy">
@@ -85,7 +60,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 175 天</div>
         <span class="delisted-badge">已下架</span>
         
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥220,000~308,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥220,000~308,000</div>
     </div>
 </div>
 <div class="card" data-name="Intreccio Pattern Shearling Cushion butter" data-price="313500" onclick="window.location='product/jp_824461V59Q09311.html'">
@@ -98,7 +73,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 13 天</div>
         <span class="delisted-badge">已下架</span>
         
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥156,750~219,450</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥156,750~219,450</div>
     </div>
 </div>
 <div class="card" data-name="Foulard Intreccio Centerpiece white" data-price="588500" onclick="window.location='product/jp_798093V4JR09000.html'">
@@ -111,7 +86,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥294,250~411,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥294,250~411,950</div>
     </div>
 </div>
 <div class="card" data-name="Foulard Intreccio Centerpiece vernis" data-price="588500" onclick="window.location='product/jp_798093V4JR06456.html'">
@@ -124,7 +99,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥294,250~411,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥294,250~411,950</div>
     </div>
 </div>
 <div class="card" data-name="Interlocking Leather Tray - S black" data-price="64900" onclick="window.location='product/jp_798272V4JR01000.html'">
@@ -137,7 +112,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Interlocking Leather Tray - M vernis/dark red" data-price="95700" onclick="window.location='product/jp_798276V4JR05863.html'">
@@ -150,7 +125,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Check Ornament gold/silver" data-price="34100" onclick="window.location='product/jp_856809V61G18488.html'">
@@ -163,7 +138,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥17,050~23,870</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥17,050~23,870</div>
     </div>
 </div>
 <div class="card" data-name="Set Of Two Check Ornaments gold/silver" data-price="57200" onclick="window.location='product/jp_856812V61G18487.html'">
@@ -176,7 +151,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥28,600~40,040</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥28,600~40,040</div>
     </div>
 </div>
 <div class="card" data-name="Redstone Glaze Candle red/white/black" data-price="61600" onclick="window.location='product/jp_788673VV5709980.html'">
@@ -189,7 +164,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥30,800~43,120</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥30,800~43,120</div>
     </div>
 </div>
 <div class="card" data-name="Lantern Glaze Candle yellow/white/black" data-price="61600" onclick="window.location='product/jp_788704VV5709980.html'">
@@ -202,7 +177,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥30,800~43,120</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥30,800~43,120</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Shoe Horn vernis/natural" data-price="57200" onclick="window.location='product/jp_819290V59D16465.html'">
@@ -215,7 +190,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥28,600~40,040</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥28,600~40,040</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Shoe Horn parakeet/natural" data-price="57200" onclick="window.location='product/jp_819290V59D13880.html'">
@@ -228,7 +203,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥28,600~40,040</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥28,600~40,040</div>
     </div>
 </div>
 <div class="card" data-name="Interlocking Basket fondant" data-price="297000" onclick="window.location='product/jp_819852V3DG02106.html'">
@@ -241,7 +216,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥148,500~207,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥148,500~207,900</div>
     </div>
 </div>
 <div class="card" data-name="Interlocking Basket amber/dark green" data-price="297000" onclick="window.location='product/jp_819852V3DG02560.html'">
@@ -254,7 +229,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥148,500~207,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥148,500~207,900</div>
     </div>
 </div>
 <div class="card" data-name="Interlocking Leather Tray - S parakeet" data-price="51700" onclick="window.location='product/jp_798272V3DG03708.html'">
@@ -267,7 +242,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥25,850~36,190</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥25,850~36,190</div>
     </div>
 </div>
 <div class="card" data-name="Jenga Set dark red" data-price="979000" onclick="window.location='product/jp_858786V68A38284.html'">
@@ -280,7 +255,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥489,500~685,300</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥489,500~685,300</div>
     </div>
 </div>
 <div class="card" data-name="Yatzy Set cypress" data-price="924000" onclick="window.location='product/jp_859045V4IC38264.html'">
@@ -293,7 +268,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥462,000~646,800</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥462,000~646,800</div>
     </div>
 </div>
 <div class="card" data-name="Backgammon fondant" data-price="1595000" onclick="window.location='product/jp_859046V4IC28260.html'">
@@ -306,7 +281,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥797,500~1,116,500</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥797,500~1,116,500</div>
     </div>
 </div>
 <div class="card" data-name="Chess And Checkers Set straw/barolo" data-price="2530000" onclick="window.location='product/jp_859044V68D18792.html'">
@@ -319,7 +294,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥1,265,000~1,771,000</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥1,265,000~1,771,000</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Playing Cards barolo/sea salt" data-price="129800" onclick="window.location='product/jp_858799V5K302489.html'">
@@ -332,7 +307,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥64,900~90,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥64,900~90,860</div>
     </div>
 </div>
 <div class="card" data-name="Playing Cards black" data-price="103400" onclick="window.location='product/jp_779714VA9521000.html'">
@@ -345,7 +320,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥51,700~72,380</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥51,700~72,380</div>
     </div>
 </div>
 <div class="card" data-name="Jacquard Check Cushion abyss/wood" data-price="129800" onclick="window.location='product/jp_858997V5A308485.html'">
@@ -358,7 +333,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥64,900~90,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥64,900~90,860</div>
     </div>
 </div>
 <div class="card" data-name="Jacquard Check Blanket abyss/wood" data-price="242000" onclick="window.location='product/jp_858999V5A308485.html'">
@@ -371,7 +346,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥121,000~169,400</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥121,000~169,400</div>
     </div>
 </div>
 <div class="card" data-name="Jacquard Check Cushion greige/white" data-price="129800" onclick="window.location='product/jp_820303V5A307300.html'">
@@ -384,7 +359,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥64,900~90,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥64,900~90,860</div>
     </div>
 </div>
 <div class="card" data-name="Jacquard Check Blanket greige/grey" data-price="242000" onclick="window.location='product/jp_820289V5A307300.html'">
@@ -397,7 +372,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥121,000~169,400</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥121,000~169,400</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Patch Cushion grey/black" data-price="137500" onclick="window.location='product/jp_807673V0VD11264.html'">
@@ -410,7 +385,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥68,750~96,250</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥68,750~96,250</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Patch Cushion greige/black" data-price="137500" onclick="window.location='product/jp_807673V0VD17311.html'">
@@ -423,7 +398,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥68,750~96,250</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥68,750~96,250</div>
     </div>
 </div>
 <div class="card" data-name="Padded Intreccio Cushion barolo" data-price="294800" onclick="window.location='product/jp_779740V3DG02240.html'">
@@ -436,7 +411,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥147,400~206,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥147,400~206,360</div>
     </div>
 </div>
 <div class="card" data-name="Padded Intreccio Cushion black" data-price="294800" onclick="window.location='product/jp_779740V3DG01000.html'">
@@ -449,7 +424,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥147,400~206,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥147,400~206,360</div>
     </div>
 </div>
 <div class="card" data-name="Padded Intreccio Cushion red stone" data-price="294800" onclick="window.location='product/jp_779740V3DG06566.html'">
@@ -462,7 +437,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥147,400~206,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥147,400~206,360</div>
     </div>
 </div>
 <div class="card" data-name="Padded Intreccio Cushion dark green" data-price="294800" onclick="window.location='product/jp_779740V3DG03000.html'">
@@ -475,7 +450,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥147,400~206,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥147,400~206,360</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Dog Collar fondant" data-price="92400" onclick="window.location='product/jp_854525V63K12145.html'">
@@ -488,7 +463,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,200~64,679</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,200~64,679</div>
     </div>
 </div>
 <div class="card" data-name="Medium Intrecciato Dog Collar fondant" data-price="92400" onclick="window.location='product/jp_854526V60R12145.html'">
@@ -501,7 +476,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,200~64,679</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,200~64,679</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Dog Collar parakeet" data-price="92400" onclick="window.location='product/jp_854525V63K13724.html'">
@@ -514,7 +489,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,200~64,679</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,200~64,679</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Dog Leash parakeet" data-price="148500" onclick="window.location='product/jp_854528V63K13724.html'">
@@ -527,7 +502,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥74,250~103,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥74,250~103,950</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Dog Collar barolo" data-price="92400" onclick="window.location='product/jp_854525V63K12245.html'">
@@ -540,7 +515,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,200~64,679</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,200~64,679</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Dog Leash barolo" data-price="148500" onclick="window.location='product/jp_854528V63K12245.html'">
@@ -553,7 +528,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥74,250~103,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥74,250~103,950</div>
     </div>
 </div>
 <div class="card" data-name="Medium Intrecciato Dog Collar barolo" data-price="92400" onclick="window.location='product/jp_854526V60R12245.html'">
@@ -566,7 +541,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,200~64,679</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,200~64,679</div>
     </div>
 </div>
 <div class="card" data-name="Medium Intrecciato Dog Leash barolo" data-price="148500" onclick="window.location='product/jp_854530V60R12245.html'">
@@ -579,7 +554,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥74,250~103,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥74,250~103,950</div>
     </div>
 </div>
 <div class="card" data-name="Medium Intrecciato Dog Collar parakeet" data-price="92400" onclick="window.location='product/jp_854526V60R13724.html'">
@@ -592,7 +567,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,200~64,679</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,200~64,679</div>
     </div>
 </div>
 <div class="card" data-name="Medium Intrecciato Dog Leash parakeet" data-price="148500" onclick="window.location='product/jp_854530V60R13724.html'">
@@ -605,7 +580,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 179 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥74,250~103,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥74,250~103,950</div>
     </div>
 </div>
 <div class="card" data-name="Raintree Glaze Candle green/white/black" data-price="61600" onclick="window.location='product/jp_788735VV5709980.html'">
@@ -618,7 +593,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥30,800~43,120</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥30,800~43,120</div>
     </div>
 </div>
 <div class="card" data-name="Frescobol Carioca™ Beach Bats glossy wood/parakeet" data-price="158400" onclick="window.location='product/jp_729873V2MY28459.html'">
@@ -631,7 +606,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Dog Collar emerald/white" data-price="103400" onclick="window.location='product/jp_854525V66H18432.html'">
@@ -644,7 +619,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥51,700~72,380</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥51,700~72,380</div>
     </div>
 </div>
 <div class="card" data-name="Small Intrecciato Dog Leash emerald/white" data-price="160600" onclick="window.location='product/jp_854528V66H18432.html'">
@@ -657,7 +632,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥80,300~112,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥80,300~112,420</div>
     </div>
 </div>
 <div class="card" data-name="Medium Intrecciato Dog Leash emerald/white" data-price="160600" onclick="window.location='product/jp_854530V60P18432.html'">
@@ -670,7 +645,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥80,300~112,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥80,300~112,420</div>
     </div>
 </div>
 <div class="card" data-name="Vanity Case espresso" data-price="412500" onclick="window.location='product/jp_869368V5B702028.html'">
@@ -683,7 +658,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥206,250~288,750</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥206,250~288,750</div>
     </div>
 </div>
 <div class="card" data-name="Vanity Case black" data-price="412500" onclick="window.location='product/jp_869368V5B708425.html'">
@@ -696,7 +671,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥206,250~288,750</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥206,250~288,750</div>
     </div>
 </div>
 <div class="card" data-name="Small Cosmetic Pouch black" data-price="176000" onclick="window.location='product/jp_875257V5B708425.html'">
@@ -709,7 +684,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥88,000~123,199</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥88,000~123,199</div>
     </div>
 </div>
 <div class="card" data-name="Medium Cosmetic Pouch espresso" data-price="261800" onclick="window.location='product/jp_875256V5B702028.html'">
@@ -722,7 +697,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,900~183,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,900~183,260</div>
     </div>
 </div>
 <div class="card" data-name="Large Cosmetic Pouch black" data-price="335500" onclick="window.location='product/jp_875255V5B708425.html'">
@@ -735,7 +710,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥167,750~234,849</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥167,750~234,849</div>
     </div>
 </div>
 <div class="card" data-name="Perfume Holder Charm black" data-price="64900" onclick="window.location='product/jp_872493V5B711000.html'">
@@ -748,7 +723,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Perfume Holder Charm espresso" data-price="64900" onclick="window.location='product/jp_872493V5B712006.html'">
@@ -761,7 +736,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Perfume Holder Charm deep mahogany" data-price="64900" onclick="window.location='product/jp_872493V5B716176.html'">
@@ -774,7 +749,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Small Perfume Holder black" data-price="74800" onclick="window.location='product/jp_872492V5B711000.html'">
@@ -787,7 +762,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥37,400~52,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥37,400~52,360</div>
     </div>
 </div>
 <div class="card" data-name="Small Perfume Holder espresso" data-price="74800" onclick="window.location='product/jp_872492V5B712006.html'">
@@ -800,7 +775,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥37,400~52,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥37,400~52,360</div>
     </div>
 </div>
 <div class="card" data-name="Small Perfume Holder alabaster" data-price="74800" onclick="window.location='product/jp_872492V5B719117.html'">
@@ -813,7 +788,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥37,400~52,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥37,400~52,360</div>
     </div>
 </div>
 <div class="card" data-name="Small Perfume Holder cardinal" data-price="74800" onclick="window.location='product/jp_872492V5B716260.html'">
@@ -826,7 +801,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥37,400~52,360</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥37,400~52,360</div>
     </div>
 </div>
 <div class="card" data-name="Large Perfume Holder black" data-price="84700" onclick="window.location='product/jp_872491V5B711000.html'">
@@ -839,7 +814,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥42,350~59,289</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥42,350~59,289</div>
     </div>
 </div>
 <div class="card" data-name="Large Perfume Holder espresso" data-price="84700" onclick="window.location='product/jp_872491V5B712006.html'">
@@ -852,7 +827,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥42,350~59,289</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥42,350~59,289</div>
     </div>
 </div>
 <div class="card" data-name="Large Perfume Holder deep mahogany" data-price="84700" onclick="window.location='product/jp_872491V5B716176.html'">
@@ -865,7 +840,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥42,350~59,289</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥42,350~59,289</div>
     </div>
 </div>
 <div class="card" data-name="Large Perfume Holder alabaster" data-price="84700" onclick="window.location='product/jp_872491V5B719117.html'">
@@ -878,7 +853,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥42,350~59,289</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥42,350~59,289</div>
     </div>
 </div>
 <div class="card" data-name="Small Cosmetic Pouch deep mahogany" data-price="176000" onclick="window.location='product/jp_875257V5B706146.html'">
@@ -891,7 +866,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥88,000~123,199</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥88,000~123,199</div>
     </div>
 </div>
 <div class="card" data-name="Pocket Mirror basil" data-price="112200" onclick="window.location='product/jp_873004V5B723022.html'">
@@ -904,7 +879,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 72 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥56,100~78,540</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥56,100~78,540</div>
     </div>
 </div>
 <div class="card" data-name="Volcanic Glazed Pear black/white/blue" data-price="191400" onclick="window.location='product/jp_779656V2KC01020.html'">
@@ -917,7 +892,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 121 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,700~133,980</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,700~133,980</div>
     </div>
 </div>
 <div class="card" data-name="Volcanic Glazed Pear black/white/green" data-price="191400" onclick="window.location='product/jp_779656V2KC01022.html'">
@@ -930,7 +905,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 121 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥95,700~133,980</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥95,700~133,980</div>
     </div>
 </div>
 <div class="card" data-name="Volcanic Glazed Oval black/white/green" data-price="165000" onclick="window.location='product/jp_779650V2KC01022.html'">
@@ -943,7 +918,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 121 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥82,500~115,499</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥82,500~115,499</div>
     </div>
 </div>
 <div class="card" data-name="Volcanic Glazed Oval yellow/black/white" data-price="165000" onclick="window.location='product/jp_779650V2KC08597.html'">
@@ -956,7 +931,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 121 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥82,500~115,499</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥82,500~115,499</div>
     </div>
 </div>
 <div class="card" data-name="Large Leather Tray barolo" data-price="126500" onclick="window.location='product/jp_779710V3DG02240.html'">
@@ -969,7 +944,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 121 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥63,250~88,550</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥63,250~88,550</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Shoe Horn black/natural" data-price="55000" onclick="window.location='product/jp_819290V59D11244.html'">
@@ -982,11 +957,11 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 64 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥27,500~38,500</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥27,500~38,500</div>
     </div>
 </div>
 <div class="card" data-name="Rosa Ballerina blu venezia" data-price="0" onclick="window.location='product/jp_837887V4VE04015.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Rosa Ballerina" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Rosa Ballerina" loading="lazy">
     <div class="info">
         <div class="name">Rosa Ballerina</div>
         <div class="color">blu venezia</div>
@@ -999,7 +974,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Rosa Ballerina deep mahogany" data-price="0" onclick="window.location='product/jp_837887V4VE06176.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Rosa Ballerina" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Rosa Ballerina" loading="lazy">
     <div class="info">
         <div class="name">Rosa Ballerina</div>
         <div class="color">deep mahogany</div>
@@ -1012,7 +987,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton And Silk Crinkled Shorts wader green" data-price="0" onclick="window.location='product/jp_864810V6BY03476.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton And Silk Crinkled Shorts" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton And Silk Crinkled Shorts" loading="lazy">
     <div class="info">
         <div class="name">Cotton And Silk Crinkled Shorts</div>
         <div class="color">wader green</div>
@@ -1025,7 +1000,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton Poplin Shirt pearl gray" data-price="0" onclick="window.location='product/jp_852469V6CV01427.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton Poplin Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton Poplin Shirt" loading="lazy">
     <div class="info">
         <div class="name">Cotton Poplin Shirt</div>
         <div class="color">pearl gray</div>
@@ -1038,7 +1013,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton Oxford Belted Shirt pale pink/white" data-price="239800" onclick="window.location='product/jp_861467V6CW06724.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton Oxford Belted Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton Oxford Belted Shirt" loading="lazy">
     <div class="info">
         <div class="name">Cotton Oxford Belted Shirt</div>
         <div class="color">pale pink/white</div>
@@ -1047,11 +1022,11 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 22 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Wool And Linen Pants green/lava mel" data-price="260700" onclick="window.location='product/jp_853568V6DL03133.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool And Linen Pants" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool And Linen Pants" loading="lazy">
     <div class="info">
         <div class="name">Wool And Linen Pants</div>
         <div class="color">green/lava mel</div>
@@ -1060,11 +1035,11 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 22 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥130,350~182,490</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥130,350~182,490</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet blush" data-price="0" onclick="window.location='product/jp_742330VCPP35675.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Small Bi-Fold Wallet" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Small Bi-Fold Wallet" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Small Bi-Fold Wallet</div>
         <div class="color">blush</div>
@@ -1077,7 +1052,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Silk Twill Shirt oxford blue" data-price="380600" onclick="window.location='product/jp_871457V6M804052.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Silk Twill Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Silk Twill Shirt" loading="lazy">
     <div class="info">
         <div class="name">Silk Twill Shirt</div>
         <div class="color">oxford blue</div>
@@ -1086,11 +1061,11 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 14 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥190,300~266,420</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥190,300~266,420</div>
     </div>
 </div>
 <div class="card" data-name="Déjà Minuit -  Eau De Parfum noce" data-price="0" onclick="window.location='product/jp_788842VV5709980.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Déjà Minuit -  Eau De Parfum" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Déjà Minuit -  Eau De Parfum" loading="lazy">
     <div class="info">
         <div class="name">Déjà Minuit -  Eau De Parfum</div>
         <div class="color">noce</div>
@@ -1103,7 +1078,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Almost Dawn - Parfum burned orange" data-price="0" onclick="window.location='product/jp_863738VV5709980.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Almost Dawn - Parfum" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Almost Dawn - Parfum" loading="lazy">
     <div class="info">
         <div class="name">Almost Dawn - Parfum</div>
         <div class="color">burned orange</div>
@@ -1116,7 +1091,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Come With Me - Refill deep red" data-price="0" onclick="window.location='product/jp_790054VV5709980.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Come With Me - Refill" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Come With Me - Refill" loading="lazy">
     <div class="info">
         <div class="name">Come With Me - Refill</div>
         <div class="color">deep red</div>
@@ -1129,7 +1104,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Come With Me - Eau De Parfum deep red" data-price="0" onclick="window.location='product/jp_788715VV5709980.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Come With Me - Eau De Parfum" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Come With Me - Eau De Parfum" loading="lazy">
     <div class="info">
         <div class="name">Come With Me - Eau De Parfum</div>
         <div class="color">deep red</div>
@@ -1142,7 +1117,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Crackled Leather Jacket double black" data-price="0" onclick="window.location='product/jp_852568V60Y01010.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Crackled Leather Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Crackled Leather Jacket" loading="lazy">
     <div class="info">
         <div class="name">Crackled Leather Jacket</div>
         <div class="color">double black</div>
@@ -1155,7 +1130,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Sardine Earrings silver" data-price="0" onclick="window.location='product/jp_763110V50708117.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Sardine Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Sardine Earrings" loading="lazy">
     <div class="info">
         <div class="name">Sardine Earrings</div>
         <div class="color">silver</div>
@@ -1168,7 +1143,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Large Drop Earrings yellow gold" data-price="0" onclick="window.location='product/jp_720038VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Large Drop Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Large Drop Earrings" loading="lazy">
     <div class="info">
         <div class="name">Large Drop Earrings</div>
         <div class="color">yellow gold</div>
@@ -1181,7 +1156,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Drop Earrings syrup" data-price="0" onclick="window.location='product/jp_795592VAHU46300.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Drop Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Drop Earrings" loading="lazy">
     <div class="info">
         <div class="name">Drop Earrings</div>
         <div class="color">syrup</div>
@@ -1194,7 +1169,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Drop Earrings yellow gold" data-price="0" onclick="window.location='product/jp_827020VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Drop Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Drop Earrings" loading="lazy">
     <div class="info">
         <div class="name">Drop Earrings</div>
         <div class="color">yellow gold</div>
@@ -1207,7 +1182,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Drop Medium Earrings yellow gold" data-price="0" onclick="window.location='product/jp_795593VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Drop Medium Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Drop Medium Earrings" loading="lazy">
     <div class="info">
         <div class="name">Drop Medium Earrings</div>
         <div class="color">yellow gold</div>
@@ -1220,7 +1195,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool Tailored Sweater medium gray" data-price="0" onclick="window.location='product/jp_854949V63S01306.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool Tailored Sweater" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool Tailored Sweater" loading="lazy">
     <div class="info">
         <div class="name">Wool Tailored Sweater</div>
         <div class="color">medium gray</div>
@@ -1233,7 +1208,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Small Anemone Earrings yellow gold" data-price="0" onclick="window.location='product/jp_857363VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Small Anemone Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Small Anemone Earrings" loading="lazy">
     <div class="info">
         <div class="name">Small Anemone Earrings</div>
         <div class="color">yellow gold</div>
@@ -1246,7 +1221,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Medium Indigo Wide Leg Jeans mid blue" data-price="0" onclick="window.location='product/jp_862817V69P04300.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Medium Indigo Wide Leg Jeans" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Medium Indigo Wide Leg Jeans" loading="lazy">
     <div class="info">
         <div class="name">Medium Indigo Wide Leg Jeans</div>
         <div class="color">mid blue</div>
@@ -1259,7 +1234,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Crepe Viscose Jersey Dress clove" data-price="0" onclick="window.location='product/jp_847278V4YX02487.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Crepe Viscose Jersey Dress" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Crepe Viscose Jersey Dress" loading="lazy">
     <div class="info">
         <div class="name">Crepe Viscose Jersey Dress</div>
         <div class="color">clove</div>
@@ -1272,7 +1247,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Small Ellipse Earrings blood stone" data-price="0" onclick="window.location='product/jp_815876V5HU14514.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Small Ellipse Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Small Ellipse Earrings" loading="lazy">
     <div class="info">
         <div class="name">Small Ellipse Earrings</div>
         <div class="color">blood stone</div>
@@ -1285,7 +1260,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Tech Nylon Puffer Jacket grey putty" data-price="0" onclick="window.location='product/jp_837028V5O302674.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Tech Nylon Puffer Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Tech Nylon Puffer Jacket" loading="lazy">
     <div class="info">
         <div class="name">Tech Nylon Puffer Jacket</div>
         <div class="color">grey putty</div>
@@ -1298,7 +1273,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool English Rib Dress fondant" data-price="0" onclick="window.location='product/jp_847256V5LV02113.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool English Rib Dress" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool English Rib Dress" loading="lazy">
     <div class="info">
         <div class="name">Wool English Rib Dress</div>
         <div class="color">fondant</div>
@@ -1311,7 +1286,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Cropped Jacket sandshell melange" data-price="0" onclick="window.location='product/jp_835258V3OO02783.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool And Cashmere Cropped Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool And Cashmere Cropped Jacket" loading="lazy">
     <div class="info">
         <div class="name">Wool And Cashmere Cropped Jacket</div>
         <div class="color">sandshell melange</div>
@@ -1324,7 +1299,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Brown Straight Jeans brown" data-price="0" onclick="window.location='product/jp_841017V4ZN02082.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Brown Straight Jeans" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Brown Straight Jeans" loading="lazy">
     <div class="info">
         <div class="name">Brown Straight Jeans</div>
         <div class="color">brown</div>
@@ -1337,7 +1312,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Black Denim Jeans washed black" data-price="0" onclick="window.location='product/jp_841032V5SO01003.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Black Denim Jeans" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Black Denim Jeans" loading="lazy">
     <div class="info">
         <div class="name">Black Denim Jeans</div>
         <div class="color">washed black</div>
@@ -1350,7 +1325,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Light Viscose Sequins Dress grey" data-price="0" onclick="window.location='product/jp_724937V2JP01243.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Light Viscose Sequins Dress" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Light Viscose Sequins Dress" loading="lazy">
     <div class="info">
         <div class="name">Light Viscose Sequins Dress</div>
         <div class="color">grey</div>
@@ -1363,7 +1338,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Tech Nylon Puffer Jacket black" data-price="0" onclick="window.location='product/jp_809558VF4K01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Tech Nylon Puffer Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Tech Nylon Puffer Jacket" loading="lazy">
     <div class="info">
         <div class="name">Tech Nylon Puffer Jacket</div>
         <div class="color">black</div>
@@ -1376,7 +1351,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Charlotte Mary-Jane Ballerina alabaster" data-price="0" onclick="window.location='product/jp_868211VBSD09117.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Charlotte Mary-Jane Ballerina" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Charlotte Mary-Jane Ballerina" loading="lazy">
     <div class="info">
         <div class="name">Charlotte Mary-Jane Ballerina</div>
         <div class="color">alabaster</div>
@@ -1389,7 +1364,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cherry Mule blush" data-price="0" onclick="window.location='product/jp_868225VBSD05672.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cherry Mule" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cherry Mule" loading="lazy">
     <div class="info">
         <div class="name">Cherry Mule</div>
         <div class="color">blush</div>
@@ -1402,7 +1377,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Large Drop Brooch yellow gold" data-price="0" onclick="window.location='product/jp_840080VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Large Drop Brooch" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Large Drop Brooch" loading="lazy">
     <div class="info">
         <div class="name">Large Drop Brooch</div>
         <div class="color">yellow gold</div>
@@ -1415,7 +1390,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intrecciato Passport Case crocodile" data-price="0" onclick="window.location='product/jp_749441VCPQ43248.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Passport Case" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Passport Case" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Passport Case</div>
         <div class="color">crocodile</div>
@@ -1428,7 +1403,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="James Ankle Boot fondant" data-price="0" onclick="window.location='product/jp_843951V4QN02113.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="James Ankle Boot" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="James Ankle Boot" loading="lazy">
     <div class="info">
         <div class="name">James Ankle Boot</div>
         <div class="color">fondant</div>
@@ -1441,7 +1416,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="James Boot fondant" data-price="0" onclick="window.location='product/jp_843952V4QN02113.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="James Boot" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="James Boot" loading="lazy">
     <div class="info">
         <div class="name">James Boot</div>
         <div class="color">fondant</div>
@@ -1454,7 +1429,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Astaire Loafer ecru" data-price="0" onclick="window.location='product/jp_796696V3QE19612.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Astaire Loafer" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Astaire Loafer" loading="lazy">
     <div class="info">
         <div class="name">Astaire Loafer</div>
         <div class="color">ecru</div>
@@ -1467,7 +1442,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Letter D Charm mud" data-price="0" onclick="window.location='product/jp_844673V3D812844.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Letter D Charm" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Letter D Charm" loading="lazy">
     <div class="info">
         <div class="name">Letter D Charm</div>
         <div class="color">mud</div>
@@ -1480,7 +1455,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Letter S Charm mud" data-price="0" onclick="window.location='product/jp_844692V3D812844.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Letter S Charm" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Letter S Charm" loading="lazy">
     <div class="info">
         <div class="name">Letter S Charm</div>
         <div class="color">mud</div>
@@ -1493,7 +1468,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Volcanic Bouclè Cushion red/black/white" data-price="0" onclick="window.location='product/jp_820282V5A101099.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Volcanic Bouclè Cushion" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Volcanic Bouclè Cushion" loading="lazy">
     <div class="info">
         <div class="name">Volcanic Bouclè Cushion</div>
         <div class="color">red/black/white</div>
@@ -1506,7 +1481,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Lug Hiking Ankle Boot toffee/porridge" data-price="0" onclick="window.location='product/jp_843955V2WTB2119.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Lug Hiking Ankle Boot" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Lug Hiking Ankle Boot" loading="lazy">
     <div class="info">
         <div class="name">Lug Hiking Ankle Boot</div>
         <div class="color">toffee/porridge</div>
@@ -1519,7 +1494,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Lug Chelsea Ankle Boot black" data-price="0" onclick="window.location='product/jp_634396VBS501000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Lug Chelsea Ankle Boot" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Lug Chelsea Ankle Boot" loading="lazy">
     <div class="info">
         <div class="name">Lug Chelsea Ankle Boot</div>
         <div class="color">black</div>
@@ -1532,7 +1507,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Knot Ankle Boot sea salt" data-price="0" onclick="window.location='product/jp_763831V3M709031.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Knot Ankle Boot" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Knot Ankle Boot" loading="lazy">
     <div class="info">
         <div class="name">Knot Ankle Boot</div>
         <div class="color">sea salt</div>
@@ -1545,7 +1520,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Leather Skirt admiral" data-price="0" onclick="window.location='product/jp_835297V5BX04225.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Leather Skirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Leather Skirt" loading="lazy">
     <div class="info">
         <div class="name">Leather Skirt</div>
         <div class="color">admiral</div>
@@ -1558,7 +1533,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Leather Blouson black" data-price="0" onclick="window.location='product/jp_843999V5BX01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Leather Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Leather Blouson" loading="lazy">
     <div class="info">
         <div class="name">Leather Blouson</div>
         <div class="color">black</div>
@@ -1571,7 +1546,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Rosa Ballerina new emerald green" data-price="0" onclick="window.location='product/jp_837887V4VE03134.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Rosa Ballerina" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Rosa Ballerina" loading="lazy">
     <div class="info">
         <div class="name">Rosa Ballerina</div>
         <div class="color">new emerald green</div>
@@ -1584,7 +1559,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Rosa Ballerina ocean" data-price="0" onclick="window.location='product/jp_843963V5XR14306.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Rosa Ballerina" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Rosa Ballerina" loading="lazy">
     <div class="info">
         <div class="name">Rosa Ballerina</div>
         <div class="color">ocean</div>
@@ -1597,7 +1572,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Medium Indigo Straight Jeans mid blue" data-price="0" onclick="window.location='product/jp_862816V69P04300.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Medium Indigo Straight Jeans" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Medium Indigo Straight Jeans" loading="lazy">
     <div class="info">
         <div class="name">Medium Indigo Straight Jeans</div>
         <div class="color">mid blue</div>
@@ -1610,7 +1585,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Knot Ring yellow gold" data-price="0" onclick="window.location='product/jp_815946VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Knot Ring" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Knot Ring" loading="lazy">
     <div class="info">
         <div class="name">Knot Ring</div>
         <div class="color">yellow gold</div>
@@ -1623,7 +1598,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton Jersey T-Shirt white" data-price="0" onclick="window.location='product/jp_825154V4N509000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton Jersey T-Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton Jersey T-Shirt" loading="lazy">
     <div class="info">
         <div class="name">Cotton Jersey T-Shirt</div>
         <div class="color">white</div>
@@ -1636,7 +1611,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Melange Wool Shirt dark indigo" data-price="0" onclick="window.location='product/jp_832289V5VQ04023.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Melange Wool Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Melange Wool Shirt" loading="lazy">
     <div class="info">
         <div class="name">Melange Wool Shirt</div>
         <div class="color">dark indigo</div>
@@ -1649,7 +1624,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Washed Silk Taffeta Shirt chalk" data-price="0" onclick="window.location='product/jp_867616V6D809071.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Washed Silk Taffeta Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Washed Silk Taffeta Shirt" loading="lazy">
     <div class="info">
         <div class="name">Washed Silk Taffeta Shirt</div>
         <div class="color">chalk</div>
@@ -1662,7 +1637,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Vesta Sling Back Pump butter yellow" data-price="0" onclick="window.location='product/jp_868248V3H907243.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Vesta Sling Back Pump" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Vesta Sling Back Pump" loading="lazy">
     <div class="info">
         <div class="name">Vesta Sling Back Pump</div>
         <div class="color">butter yellow</div>
@@ -1675,7 +1650,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Drop Ring yellow gold" data-price="0" onclick="window.location='product/jp_857255VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Drop Ring" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Drop Ring" loading="lazy">
     <div class="info">
         <div class="name">Drop Ring</div>
         <div class="color">yellow gold</div>
@@ -1688,7 +1663,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="James Loafer black" data-price="0" onclick="window.location='product/jp_855210VBPB01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="James Loafer" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="James Loafer" loading="lazy">
     <div class="info">
         <div class="name">James Loafer</div>
         <div class="color">black</div>
@@ -1701,7 +1676,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Knot Pump black" data-price="0" onclick="window.location='product/jp_796528V4BH01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Knot Pump" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Knot Pump" loading="lazy">
     <div class="info">
         <div class="name">Knot Pump</div>
         <div class="color">black</div>
@@ -1714,7 +1689,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Stretch Nylon Bikini lava" data-price="0" onclick="window.location='product/jp_836093V3PP08687.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Stretch Nylon Bikini" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Stretch Nylon Bikini" loading="lazy">
     <div class="info">
         <div class="name">Stretch Nylon Bikini</div>
         <div class="color">lava</div>
@@ -1727,7 +1702,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Technical Cotton Blouson midnight blue/black" data-price="0" onclick="window.location='product/jp_814215V4D704212.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Technical Cotton Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Technical Cotton Blouson" loading="lazy">
     <div class="info">
         <div class="name">Technical Cotton Blouson</div>
         <div class="color">midnight blue/black</div>
@@ -1740,7 +1715,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Parco Flat Mule daffodil" data-price="0" onclick="window.location='product/jp_837737V2ED07176.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Parco Flat Mule" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Parco Flat Mule" loading="lazy">
     <div class="info">
         <div class="name">Parco Flat Mule</div>
         <div class="color">daffodil</div>
@@ -1753,7 +1728,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Large Prisma Earrings yellow gold" data-price="0" onclick="window.location='product/jp_865923VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Large Prisma Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Large Prisma Earrings" loading="lazy">
     <div class="info">
         <div class="name">Large Prisma Earrings</div>
         <div class="color">yellow gold</div>
@@ -1766,7 +1741,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Sabato Slipper alabaster" data-price="0" onclick="window.location='product/jp_866730V3H909117.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Sabato Slipper" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Sabato Slipper" loading="lazy">
     <div class="info">
         <div class="name">Sabato Slipper</div>
         <div class="color">alabaster</div>
@@ -1779,7 +1754,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Fluid Silk Viscose Top chalk" data-price="0" onclick="window.location='product/jp_862473V6CZ09071.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Fluid Silk Viscose Top" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Fluid Silk Viscose Top" loading="lazy">
     <div class="info">
         <div class="name">Fluid Silk Viscose Top</div>
         <div class="color">chalk</div>
@@ -1792,7 +1767,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool Rib Top chalk" data-price="0" onclick="window.location='product/jp_835467V5L709071.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool Rib Top" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool Rib Top" loading="lazy">
     <div class="info">
         <div class="name">Wool Rib Top</div>
         <div class="color">chalk</div>
@@ -1805,7 +1780,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Stretch Rib Cotton Tank Top chalk" data-price="0" onclick="window.location='product/jp_715043V2I509071.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Stretch Rib Cotton Tank Top" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Stretch Rib Cotton Tank Top" loading="lazy">
     <div class="info">
         <div class="name">Stretch Rib Cotton Tank Top</div>
         <div class="color">chalk</div>
@@ -1818,7 +1793,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cashmere And Silk Rib Shirt wader green" data-price="0" onclick="window.location='product/jp_864453V2DK03476.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cashmere And Silk Rib Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cashmere And Silk Rib Shirt" loading="lazy">
     <div class="info">
         <div class="name">Cashmere And Silk Rib Shirt</div>
         <div class="color">wader green</div>
@@ -1831,7 +1806,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Indigo Straight Jeans indigo" data-price="0" onclick="window.location='product/jp_831607V5SN04245.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Indigo Straight Jeans" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Indigo Straight Jeans" loading="lazy">
     <div class="info">
         <div class="name">Indigo Straight Jeans</div>
         <div class="color">indigo</div>
@@ -1844,7 +1819,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool Boucle Skirt bubble" data-price="0" onclick="window.location='product/jp_812471V4WQ04033.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool Boucle Skirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool Boucle Skirt" loading="lazy">
     <div class="info">
         <div class="name">Wool Boucle Skirt</div>
         <div class="color">bubble</div>
@@ -1857,7 +1832,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool Bouclé Cardigan oxblood melange" data-price="0" onclick="window.location='product/jp_812469V4WQ02151.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool Bouclé Cardigan" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool Bouclé Cardigan" loading="lazy">
     <div class="info">
         <div class="name">Wool Bouclé Cardigan</div>
         <div class="color">oxblood melange</div>
@@ -1870,7 +1845,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool English Rib Cardigan dove" data-price="0" onclick="window.location='product/jp_838107V5LV09317.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool English Rib Cardigan" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool English Rib Cardigan" loading="lazy">
     <div class="info">
         <div class="name">Wool English Rib Cardigan</div>
         <div class="color">dove</div>
@@ -1883,7 +1858,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton And Viscose Twinset navy" data-price="0" onclick="window.location='product/jp_841817V5M504121.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton And Viscose Twinset" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton And Viscose Twinset" loading="lazy">
     <div class="info">
         <div class="name">Cotton And Viscose Twinset</div>
         <div class="color">navy</div>
@@ -1896,7 +1871,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Ape Ring white/gold caramel" data-price="0" onclick="window.location='product/jp_839375VBOB79766.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Ape Ring" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Ape Ring" loading="lazy">
     <div class="info">
         <div class="name">Ape Ring</div>
         <div class="color">white/gold caramel</div>
@@ -1909,7 +1884,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intreccio Ring white" data-price="0" onclick="window.location='product/jp_838184VBOB69000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intreccio Ring" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intreccio Ring" loading="lazy">
     <div class="info">
         <div class="name">Intreccio Ring</div>
         <div class="color">white</div>
@@ -1922,7 +1897,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Tech Nylon Blouson grey putty" data-price="0" onclick="window.location='product/jp_837039V5O302674.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Tech Nylon Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Tech Nylon Blouson" loading="lazy">
     <div class="info">
         <div class="name">Tech Nylon Blouson</div>
         <div class="color">grey putty</div>
@@ -1935,7 +1910,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Faded Black Denim Jacket black" data-price="0" onclick="window.location='product/jp_862600V69O01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Faded Black Denim Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Faded Black Denim Jacket" loading="lazy">
     <div class="info">
         <div class="name">Faded Black Denim Jacket</div>
         <div class="color">black</div>
@@ -1948,7 +1923,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton Printed Jersey T-Shirt chalk" data-price="0" onclick="window.location='product/jp_838937V4N509071.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton Printed Jersey T-Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton Printed Jersey T-Shirt" loading="lazy">
     <div class="info">
         <div class="name">Cotton Printed Jersey T-Shirt</div>
         <div class="color">chalk</div>
@@ -1961,7 +1936,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Sunday Slipper travertine" data-price="0" onclick="window.location='product/jp_730273V2ED03025.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Sunday Slipper" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Sunday Slipper" loading="lazy">
     <div class="info">
         <div class="name">Sunday Slipper</div>
         <div class="color">travertine</div>
@@ -1974,7 +1949,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Rivet Earrings silver" data-price="0" onclick="window.location='product/jp_815968V50708117.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Rivet Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Rivet Earrings" loading="lazy">
     <div class="info">
         <div class="name">Rivet Earrings</div>
         <div class="color">silver</div>
@@ -1987,7 +1962,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Stripe Cotton And Linen Shirt cloud/fondant/lava" data-price="0" onclick="window.location='product/jp_833878V5PI05259.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Stripe Cotton And Linen Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Stripe Cotton And Linen Shirt" loading="lazy">
     <div class="info">
         <div class="name">Stripe Cotton And Linen Shirt</div>
         <div class="color">cloud/fondant/lava</div>
@@ -2000,7 +1975,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool And Cotton Shirt indigo" data-price="0" onclick="window.location='product/jp_703578V5CN04245.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool And Cotton Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool And Cotton Shirt" loading="lazy">
     <div class="info">
         <div class="name">Wool And Cotton Shirt</div>
         <div class="color">indigo</div>
@@ -2013,7 +1988,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool Twill Shirt black" data-price="0" onclick="window.location='product/jp_798323V3PH01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool Twill Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool Twill Shirt" loading="lazy">
     <div class="info">
         <div class="name">Wool Twill Shirt</div>
         <div class="color">black</div>
@@ -2026,7 +2001,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intrecciato Iphone 16 Pro Foglio Case black" data-price="0" onclick="window.location='product/jp_838801V2HL01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Iphone 16 Pro Foglio Case" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Iphone 16 Pro Foglio Case" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Iphone 16 Pro Foglio Case</div>
         <div class="color">black</div>
@@ -2039,7 +2014,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool And Cashmere Overshirt sandshell melange" data-price="0" onclick="window.location='product/jp_830104V3OO02783.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool And Cashmere Overshirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool And Cashmere Overshirt" loading="lazy">
     <div class="info">
         <div class="name">Wool And Cashmere Overshirt</div>
         <div class="color">sandshell melange</div>
@@ -2052,7 +2027,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Grain De Poudre Tuxedo Jacket black" data-price="0" onclick="window.location='product/jp_847521V4C201000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Grain De Poudre Tuxedo Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Grain De Poudre Tuxedo Jacket" loading="lazy">
     <div class="info">
         <div class="name">Grain De Poudre Tuxedo Jacket</div>
         <div class="color">black</div>
@@ -2065,7 +2040,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Fine Wool Kimono Blouson charcoal melange" data-price="0" onclick="window.location='product/jp_833836V4XP01307.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Fine Wool Kimono Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Fine Wool Kimono Blouson" loading="lazy">
     <div class="info">
         <div class="name">Fine Wool Kimono Blouson</div>
         <div class="color">charcoal melange</div>
@@ -2078,7 +2053,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Vintage Indigo Straight Jeans mid blue" data-price="0" onclick="window.location='product/jp_831605V42W04715.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Vintage Indigo Straight Jeans" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Vintage Indigo Straight Jeans" loading="lazy">
     <div class="info">
         <div class="name">Vintage Indigo Straight Jeans</div>
         <div class="color">mid blue</div>
@@ -2091,7 +2066,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Double Wool Coat anthracite melange" data-price="0" onclick="window.location='product/jp_833832V34N01003.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Double Wool Coat" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Double Wool Coat" loading="lazy">
     <div class="info">
         <div class="name">Double Wool Coat</div>
         <div class="color">anthracite melange</div>
@@ -2104,7 +2079,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Quilted Cotton Overshirt sea salt" data-price="0" onclick="window.location='product/jp_837036V5O609028.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Quilted Cotton Overshirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Quilted Cotton Overshirt" loading="lazy">
     <div class="info">
         <div class="name">Quilted Cotton Overshirt</div>
         <div class="color">sea salt</div>
@@ -2117,7 +2092,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Leather Nappa Shorts olive oil" data-price="0" onclick="window.location='product/jp_837409V5AC01352.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Leather Nappa Shorts" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Leather Nappa Shorts" loading="lazy">
     <div class="info">
         <div class="name">Leather Nappa Shorts</div>
         <div class="color">olive oil</div>
@@ -2130,7 +2105,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Viscose And Silk Kimono Blouson grey putty" data-price="0" onclick="window.location='product/jp_833836V5QR02674.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Viscose And Silk Kimono Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Viscose And Silk Kimono Blouson" loading="lazy">
     <div class="info">
         <div class="name">Viscose And Silk Kimono Blouson</div>
         <div class="color">grey putty</div>
@@ -2143,7 +2118,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Nylon Intrecciato Pattern Swim Shorts camo" data-price="0" onclick="window.location='product/jp_729758V2Q103749.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Nylon Intrecciato Pattern Swim Shorts" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Nylon Intrecciato Pattern Swim Shorts" loading="lazy">
     <div class="info">
         <div class="name">Nylon Intrecciato Pattern Swim Shorts</div>
         <div class="color">camo</div>
@@ -2156,7 +2131,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Stripe Nylon Swim Shorts cloud/fondant/lava" data-price="0" onclick="window.location='product/jp_796983V5T205259.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Stripe Nylon Swim Shorts" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Stripe Nylon Swim Shorts" loading="lazy">
     <div class="info">
         <div class="name">Stripe Nylon Swim Shorts</div>
         <div class="color">cloud/fondant/lava</div>
@@ -2169,7 +2144,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Resinated Cotton Blouson vulcano" data-price="0" onclick="window.location='product/jp_826331V5D201592.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Resinated Cotton Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Resinated Cotton Blouson" loading="lazy">
     <div class="info">
         <div class="name">Resinated Cotton Blouson</div>
         <div class="color">vulcano</div>
@@ -2182,7 +2157,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Frosted Poplin Puffer Gilet liana" data-price="0" onclick="window.location='product/jp_815200V1LE09523.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Frosted Poplin Puffer Gilet" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Frosted Poplin Puffer Gilet" loading="lazy">
     <div class="info">
         <div class="name">Frosted Poplin Puffer Gilet</div>
         <div class="color">liana</div>
@@ -2195,7 +2170,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Wool Grain De Poudre Trousers eclipse" data-price="0" onclick="window.location='product/jp_815297V4C206113.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Wool Grain De Poudre Trousers" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Wool Grain De Poudre Trousers" loading="lazy">
     <div class="info">
         <div class="name">Wool Grain De Poudre Trousers</div>
         <div class="color">eclipse</div>
@@ -2208,7 +2183,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Light Wool Pinstripes Jacket medium gray/white" data-price="0" onclick="window.location='product/jp_862216V6E001532.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Light Wool Pinstripes Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Light Wool Pinstripes Jacket" loading="lazy">
     <div class="info">
         <div class="name">Light Wool Pinstripes Jacket</div>
         <div class="color">medium gray/white</div>
@@ -2221,7 +2196,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton Poplin Shirt pearl gray" data-price="0" onclick="window.location='product/jp_862382V6CV01427.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton Poplin Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton Poplin Shirt" loading="lazy">
     <div class="info">
         <div class="name">Cotton Poplin Shirt</div>
         <div class="color">pearl gray</div>
@@ -2234,7 +2209,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Medium Indigo Denim Overshirt mid blue" data-price="0" onclick="window.location='product/jp_862579V69P04300.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Medium Indigo Denim Overshirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Medium Indigo Denim Overshirt" loading="lazy">
     <div class="info">
         <div class="name">Medium Indigo Denim Overshirt</div>
         <div class="color">mid blue</div>
@@ -2247,7 +2222,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cotton Poplin Shirt white" data-price="0" onclick="window.location='product/jp_861970V6CV09000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cotton Poplin Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cotton Poplin Shirt" loading="lazy">
     <div class="info">
         <div class="name">Cotton Poplin Shirt</div>
         <div class="color">white</div>
@@ -2260,7 +2235,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Light Wool Shirt caiman" data-price="0" onclick="window.location='product/jp_852473V6DB02524.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Light Wool Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Light Wool Shirt" loading="lazy">
     <div class="info">
         <div class="name">Light Wool Shirt</div>
         <div class="color">caiman</div>
@@ -2273,7 +2248,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet fondant" data-price="0" onclick="window.location='product/jp_743211V5I512145.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Bi-Fold Wallet" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Bi-Fold Wallet" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Bi-Fold Wallet</div>
         <div class="color">fondant</div>
@@ -2286,7 +2261,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Soft Wool Blouson dark jute melange" data-price="0" onclick="window.location='product/jp_842683V3F709039.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Soft Wool Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Soft Wool Blouson" loading="lazy">
     <div class="info">
         <div class="name">Soft Wool Blouson</div>
         <div class="color">dark jute melange</div>
@@ -2299,7 +2274,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Sunday Slipper pinecone" data-price="0" onclick="window.location='product/jp_775316V2ED02354.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Sunday Slipper" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Sunday Slipper" loading="lazy">
     <div class="info">
         <div class="name">Sunday Slipper</div>
         <div class="color">pinecone</div>
@@ -2312,7 +2287,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Alchemie - Refill black" data-price="0" onclick="window.location='product/jp_790056VV5709980.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Alchemie - Refill" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Alchemie - Refill" loading="lazy">
     <div class="info">
         <div class="name">Alchemie - Refill</div>
         <div class="color">black</div>
@@ -2325,7 +2300,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Knot Earrings yellow gold" data-price="0" onclick="window.location='product/jp_865951VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Knot Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Knot Earrings" loading="lazy">
     <div class="info">
         <div class="name">Knot Earrings</div>
         <div class="color">yellow gold</div>
@@ -2338,7 +2313,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Nylon Pants navy" data-price="0" onclick="window.location='product/jp_859098V5VJ04121.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Nylon Pants" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Nylon Pants" loading="lazy">
     <div class="info">
         <div class="name">Nylon Pants</div>
         <div class="color">navy</div>
@@ -2351,7 +2326,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse dark green" data-price="0" onclick="window.location='product/jp_749412V5I513009.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Bi-Fold Wallet With Coin Purse" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Bi-Fold Wallet With Coin Purse" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Bi-Fold Wallet With Coin Purse</div>
         <div class="color">dark green</div>
@@ -2364,7 +2339,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Mini Fin Earrings silver" data-price="0" onclick="window.location='product/jp_838272V50708117.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Mini Fin Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Mini Fin Earrings" loading="lazy">
     <div class="info">
         <div class="name">Mini Fin Earrings</div>
         <div class="color">silver</div>
@@ -2377,7 +2352,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Medium Drop Earrings chili" data-price="0" onclick="window.location='product/jp_815893VAHU48822.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Medium Drop Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Medium Drop Earrings" loading="lazy">
     <div class="info">
         <div class="name">Medium Drop Earrings</div>
         <div class="color">chili</div>
@@ -2390,7 +2365,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Small Drop Earrings emerald green" data-price="0" onclick="window.location='product/jp_786247VBOH33046.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Small Drop Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Small Drop Earrings" loading="lazy">
     <div class="info">
         <div class="name">Small Drop Earrings</div>
         <div class="color">emerald green</div>
@@ -2403,7 +2378,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Medium Drop Earrings silver" data-price="0" onclick="window.location='product/jp_795593V50708117.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Medium Drop Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Medium Drop Earrings" loading="lazy">
     <div class="info">
         <div class="name">Medium Drop Earrings</div>
         <div class="color">silver</div>
@@ -2416,7 +2391,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Drop Hair Clip silver" data-price="0" onclick="window.location='product/jp_819728VBOH78117.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Drop Hair Clip" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Drop Hair Clip" loading="lazy">
     <div class="info">
         <div class="name">Drop Hair Clip</div>
         <div class="color">silver</div>
@@ -2429,7 +2404,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Knot Earrings silver/yellow gold" data-price="0" onclick="window.location='product/jp_795805V507D8119.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Knot Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Knot Earrings" loading="lazy">
     <div class="info">
         <div class="name">Knot Earrings</div>
         <div class="color">silver/yellow gold</div>
@@ -2442,7 +2417,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Large Fin Earrings chalk" data-price="0" onclick="window.location='product/jp_786216V2KC29071.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Large Fin Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Large Fin Earrings" loading="lazy">
     <div class="info">
         <div class="name">Large Fin Earrings</div>
         <div class="color">chalk</div>
@@ -2455,7 +2430,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Crepe Viscose Jersey Dress black" data-price="0" onclick="window.location='product/jp_867619V4YX01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Crepe Viscose Jersey Dress" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Crepe Viscose Jersey Dress" loading="lazy">
     <div class="info">
         <div class="name">Crepe Viscose Jersey Dress</div>
         <div class="color">black</div>
@@ -2468,7 +2443,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Faded Black Wide Leg Jeans black" data-price="0" onclick="window.location='product/jp_862817V69O01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Faded Black Wide Leg Jeans" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Faded Black Wide Leg Jeans" loading="lazy">
     <div class="info">
         <div class="name">Faded Black Wide Leg Jeans</div>
         <div class="color">black</div>
@@ -2481,7 +2456,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Small Ellipse Earrings yellow gold" data-price="0" onclick="window.location='product/jp_838225VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Small Ellipse Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Small Ellipse Earrings" loading="lazy">
     <div class="info">
         <div class="name">Small Ellipse Earrings</div>
         <div class="color">yellow gold</div>
@@ -2494,7 +2469,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Ellipse Small Earrings silver/yellow gold" data-price="0" onclick="window.location='product/jp_804866V507D8119.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Ellipse Small Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Ellipse Small Earrings" loading="lazy">
     <div class="info">
         <div class="name">Ellipse Small Earrings</div>
         <div class="color">silver/yellow gold</div>
@@ -2507,7 +2482,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Crepe Viscose Jersey Dress abyss" data-price="0" onclick="window.location='product/jp_844030V4YX04140.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Crepe Viscose Jersey Dress" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Crepe Viscose Jersey Dress" loading="lazy">
     <div class="info">
         <div class="name">Crepe Viscose Jersey Dress</div>
         <div class="color">abyss</div>
@@ -2520,7 +2495,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Double Face Wool Gilet charcoal melange" data-price="0" onclick="window.location='product/jp_835294V4CB01307.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Double Face Wool Gilet" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Double Face Wool Gilet" loading="lazy">
     <div class="info">
         <div class="name">Double Face Wool Gilet</div>
         <div class="color">charcoal melange</div>
@@ -2533,7 +2508,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Toscana Shearling Cropped Gilet metallic mist" data-price="0" onclick="window.location='product/jp_837465V27W08399.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Toscana Shearling Cropped Gilet" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Toscana Shearling Cropped Gilet" loading="lazy">
     <div class="info">
         <div class="name">Toscana Shearling Cropped Gilet</div>
         <div class="color">metallic mist</div>
@@ -2546,7 +2521,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Striped Wool Jacket black/dark blue" data-price="0" onclick="window.location='product/jp_815668V36K01292.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Striped Wool Jacket" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Striped Wool Jacket" loading="lazy">
     <div class="info">
         <div class="name">Striped Wool Jacket</div>
         <div class="color">black/dark blue</div>
@@ -2559,7 +2534,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Prisma Cat Eye Sunglasses black/green" data-price="0" onclick="window.location='product/jp_814254564.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Prisma Cat Eye Sunglasses" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Prisma Cat Eye Sunglasses" loading="lazy">
     <div class="info">
         <div class="name">Prisma Cat Eye Sunglasses</div>
         <div class="color">black/green</div>
@@ -2572,7 +2547,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Zip Around Wallet kaki" data-price="0" onclick="window.location='product/jp_796967V4LQ13386.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Piccolo Zip Around Wallet" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Piccolo Zip Around Wallet" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Piccolo Zip Around Wallet</div>
         <div class="color">kaki</div>
@@ -2585,7 +2560,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Atomic Ballerina black" data-price="0" onclick="window.location='product/jp_806850V2ED01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Atomic Ballerina" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Atomic Ballerina" loading="lazy">
     <div class="info">
         <div class="name">Atomic Ballerina</div>
         <div class="color">black</div>
@@ -2598,7 +2573,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Atomic Ankle Boot fondant" data-price="0" onclick="window.location='product/jp_811087V3H682113.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Atomic Ankle Boot" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Atomic Ankle Boot" loading="lazy">
     <div class="info">
         <div class="name">Atomic Ankle Boot</div>
         <div class="color">fondant</div>
@@ -2611,7 +2586,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cassette Passport Case black" data-price="0" onclick="window.location='product/jp_814698VCQC18425.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cassette Passport Case" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cassette Passport Case" loading="lazy">
     <div class="info">
         <div class="name">Cassette Passport Case</div>
         <div class="color">black</div>
@@ -2624,7 +2599,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case deep blue" data-price="0" onclick="window.location='product/jp_743209VCPQ38838.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Credit Card Case" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Credit Card Case" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Credit Card Case</div>
         <div class="color">deep blue</div>
@@ -2637,7 +2612,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Cassette Bi-Fold Wallet With Coin Purse black" data-price="0" onclick="window.location='product/jp_749455VBWD28803.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Cassette Bi-Fold Wallet With Coin Purse" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Cassette Bi-Fold Wallet With Coin Purse" loading="lazy">
     <div class="info">
         <div class="name">Cassette Bi-Fold Wallet With Coin Purse</div>
         <div class="color">black</div>
@@ -2650,7 +2625,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Sardine Hair Clip yellow gold" data-price="0" onclick="window.location='product/jp_857328VBOH78120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Sardine Hair Clip" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Sardine Hair Clip" loading="lazy">
     <div class="info">
         <div class="name">Sardine Hair Clip</div>
         <div class="color">yellow gold</div>
@@ -2663,7 +2638,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Small Fin Earrings yellow gold" data-price="0" onclick="window.location='product/jp_786204VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Small Fin Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Small Fin Earrings" loading="lazy">
     <div class="info">
         <div class="name">Small Fin Earrings</div>
         <div class="color">yellow gold</div>
@@ -2676,7 +2651,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Orbit Flash Sneaker abyss/ice/egg yolk" data-price="0" onclick="window.location='product/jp_838373V3MS24290.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Orbit Flash Sneaker" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Orbit Flash Sneaker" loading="lazy">
     <div class="info">
         <div class="name">Orbit Flash Sneaker</div>
         <div class="color">abyss/ice/egg yolk</div>
@@ -2689,7 +2664,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Intrecciato Suede Leather Blouson travertine" data-price="0" onclick="window.location='product/jp_811525V4HG03008.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Intrecciato Suede Leather Blouson" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Intrecciato Suede Leather Blouson" loading="lazy">
     <div class="info">
         <div class="name">Intrecciato Suede Leather Blouson</div>
         <div class="color">travertine</div>
@@ -2702,7 +2677,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Shearling Cassette Cushion butter" data-price="0" onclick="window.location='product/jp_819720V59Q09311.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Shearling Cassette Cushion" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Shearling Cassette Cushion" loading="lazy">
     <div class="info">
         <div class="name">Shearling Cassette Cushion</div>
         <div class="color">butter</div>
@@ -2715,7 +2690,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Astaire Loafer light butterscotch" data-price="0" onclick="window.location='product/jp_796697V4R309306.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Astaire Loafer" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Astaire Loafer" loading="lazy">
     <div class="info">
         <div class="name">Astaire Loafer</div>
         <div class="color">light butterscotch</div>
@@ -2728,7 +2703,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Astaire Loafer navy/white" data-price="0" onclick="window.location='product/jp_838387V54Q08746.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Astaire Loafer" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Astaire Loafer" loading="lazy">
     <div class="info">
         <div class="name">Astaire Loafer</div>
         <div class="color">navy/white</div>
@@ -2741,7 +2716,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="James Boot fondant" data-price="0" onclick="window.location='product/jp_843952V60E02113.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="James Boot" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="James Boot" loading="lazy">
     <div class="info">
         <div class="name">James Boot</div>
         <div class="color">fondant</div>
@@ -2754,7 +2729,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Fine Wool Cargo Pants black" data-price="0" onclick="window.location='product/jp_845972V4XP01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Fine Wool Cargo Pants" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Fine Wool Cargo Pants" loading="lazy">
     <div class="info">
         <div class="name">Fine Wool Cargo Pants</div>
         <div class="color">black</div>
@@ -2767,7 +2742,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Twist Earrings citrine/white" data-price="0" onclick="window.location='product/jp_844757V721K7567.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Twist Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Twist Earrings" loading="lazy">
     <div class="info">
         <div class="name">Twist Earrings</div>
         <div class="color">citrine/white</div>
@@ -2780,7 +2755,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Mini Intrecciato Leather Shirt dark barolo" data-price="0" onclick="window.location='product/jp_835883V5RR02241.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Mini Intrecciato Leather Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Mini Intrecciato Leather Shirt" loading="lazy">
     <div class="info">
         <div class="name">Mini Intrecciato Leather Shirt</div>
         <div class="color">dark barolo</div>
@@ -2793,7 +2768,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Gondola Clog butter yellow" data-price="0" onclick="window.location='product/jp_868075V2AS07243.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Gondola Clog" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Gondola Clog" loading="lazy">
     <div class="info">
         <div class="name">Gondola Clog</div>
         <div class="color">butter yellow</div>
@@ -2806,7 +2781,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Knot Earrings yellow gold" data-price="0" onclick="window.location='product/jp_708285VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Knot Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Knot Earrings" loading="lazy">
     <div class="info">
         <div class="name">Knot Earrings</div>
         <div class="color">yellow gold</div>
@@ -2819,7 +2794,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Compact Cotton Toile Shirt chalk" data-price="0" onclick="window.location='product/jp_868895V6D109071.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Compact Cotton Toile Shirt" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Compact Cotton Toile Shirt" loading="lazy">
     <div class="info">
         <div class="name">Compact Cotton Toile Shirt</div>
         <div class="color">chalk</div>
@@ -2832,7 +2807,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Rosa Ballerina black" data-price="0" onclick="window.location='product/jp_837886VBSD01000.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Rosa Ballerina" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Rosa Ballerina" loading="lazy">
     <div class="info">
         <div class="name">Rosa Ballerina</div>
         <div class="color">black</div>
@@ -2845,7 +2820,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
     </div>
 </div>
 <div class="card" data-name="Small Sardine Earrings yellow gold" data-price="0" onclick="window.location='product/jp_857320VAHU08120.html'">
-    <img src="https://via.placeholder.com/260x200?text=No+Image" alt="Small Sardine Earrings" loading="lazy">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='3' fill='%23ece8df'/></svg>" alt="Small Sardine Earrings" loading="lazy">
     <div class="info">
         <div class="name">Small Sardine Earrings</div>
         <div class="color">yellow gold</div>
@@ -2885,5 +2860,15 @@ function clearFilters() {
     ['searchInput','priceMin','priceMax'].forEach(id => { const el = document.getElementById(id); if(el) el.value=''; });
     applyFilters();
 }
+</script>
+<footer class="site-foot">資料更新 2026-12-13 23:15 · 價格與庫存以官網為準</footer>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(function () {
+    var t = b.textContent; b.textContent = '已複製'; setTimeout(function () { b.textContent = t; }, 1200);
+  });
+});
 </script>
 </body></html>

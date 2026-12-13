@@ -3,58 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BV 各國比價 — 🛍️ 其他 Other</title>
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #1a1a2e; color: #eee; }
-.header { background: #16213e; padding: 20px; text-align: center; border-bottom: 2px solid #0f3460; }
-.header h1 { font-size: 1.5em; color: #e94560; }
-.header .meta { color: #888; font-size: 0.85em; margin-top: 5px; }
-.nav { display: flex; gap: 10px; padding: 10px 20px; background: #16213e; align-items: center; flex-wrap: wrap; }
-.nav a { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.nav a.active { background: #e94560; color: #fff; }
-.sort-bar { padding: 10px 20px; background: #0f3460; display: flex; gap: 10px; align-items: center; }
-.sort-bar label { color: #aaa; font-size: 0.85em; }
-.sort-bar a { color: #e94560; text-decoration: none; font-size: 0.85em; padding: 4px 10px; border-radius: 10px; }
-.sort-bar a.active { background: #e94560; color: #fff; }
-.cat-filter { padding: 8px 20px; background: #16213e; display: flex; gap: 6px; flex-wrap: wrap; border-bottom: 1px solid #0f3460; }
-.cat-btn { padding: 5px 12px; border-radius: 15px; text-decoration: none; color: #888; background: #1a1a2e; font-size: 0.8em; }
-.cat-btn.active { background: #533483; color: #fff; }
-.info-bar { padding: 8px 20px; background: #0f3460; color: #888; font-size: 0.8em; border-bottom: 1px solid #1a1a2e; }
-.list { padding: 10px 20px; }
-.item { display: grid; grid-template-columns: 80px 1fr; gap: 15px; padding: 15px; margin-bottom: 10px; background: #16213e; border-radius: 10px; border: 1px solid #0f3460; }
-.item:hover { border-color: #e94560; }
-.item img { width: 80px; height: 80px; object-fit: contain; background: #f5f5f5; border-radius: 8px; }
-.item-info { display: flex; flex-direction: column; gap: 4px; }
-.item-info .name { font-weight: 600; font-size: 0.95em; }
-.item-info .color { color: #888; font-size: 0.8em; }
-.prices { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
-.price-tag { padding: 4px 10px; border-radius: 6px; font-size: 0.8em; }
-.price-tag.tw { background: #1b3a5c; color: #8ecae6; }
-.price-tag.jp { background: #3a1b1b; color: #ff9999; }
-.price-tag.mo { background: #1b3a2a; color: #99ffcc; }
-.price-tag.es { background: #3a2a1b; color: #ffcc99; }
-.price-tag.cheapest { border: 2px solid #4caf50; font-weight: 700; }
-.savings { color: #4caf50; font-size: 0.8em; font-weight: 600; margin-top: 4px; }
-.footer { text-align: center; padding: 20px; color: #666; font-size: 0.8em; }
-@media (max-width: 600px) {
-    .item { grid-template-columns: 60px 1fr; gap: 10px; padding: 10px; }
-    .item img { width: 60px; height: 60px; }
-    .prices { gap: 6px; }
-}
-</style>
+<title>BV 各國比價 — 其他 · Bottega 庫存追蹤</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=3c03b314">
 </head>
-<body>
+<body class="page-compare">
+<header class="site-top"><div class="wrap"><a class="brand" href="index.html"><b>BOTTEGA</b><span>庫存追蹤</span></a><nav class="nav" aria-label="主選單"><a href="index.html">商品目錄</a><a href="exclusive_jp.html">各國獨有</a><a href="events.html">活動情報</a><a href="compare.html" class="active">比價</a><a href="preorder_tw.html">預購</a><a href="delisted_tw.html">下架</a><a href="bespoke.html">訂製</a></nav></div></header>
+
 <div class="header">
-    <h1>💱 BV 各國商品比價</h1>
-    <div class="meta">台灣原價 vs 日本退稅9折 vs 澳門退稅9折 vs 西班牙退稅88折 — 統一換算台幣比較</div>
-</div>
-<div class="nav">
-    <a href="index.html">📦 商品目錄</a>
-    <a href="delisted_tw.html">🏷️ 下架商品</a>
-    <a href="preorder_tw.html">🔖 預購商品</a>
-    <a class="active" href="compare.html">💱 比價</a>
-    <a href="bespoke.html">✨ 訂製服務</a>
+    <div class="eyebrow">Price comparison</div>
+    <h1>各國價格比較</h1>
+    <div class="meta">台灣原價、日本與澳門以 9 折、西班牙以 88 折（退稅後）換算台幣比較</div>
 </div>
 <div class="sort-bar">
     <label>排序：</label>
@@ -64,16 +27,16 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
 </div>
 <div class="cat-filter">
   <a class="cat-btn" href="compare.html">全部</a>
-  <a class="cat-btn" href="compare_accessories.html">💍 飾品 Accessories</a>
-  <a class="cat-btn" href="compare_bags.html">👜 包包 Bags</a>
-  <a class="cat-btn" href="compare_eyewear.html">🕶️ 眼鏡 Eyewear</a>
-  <a class="cat-btn" href="compare_home.html">🏠 家居 Home</a>
-  <a class="cat-btn" href="compare_jewellery.html">💎 珠寶 Jewellery</a>
-  <a class="cat-btn active" href="compare_other.html">🛍️ 其他 Other</a>
-  <a class="cat-btn" href="compare_rtw.html">👗 服裝 Clothing</a>
-  <a class="cat-btn" href="compare_shoes.html">👠 鞋子 Shoes</a>
-  <a class="cat-btn" href="compare_slg.html">👛 皮夾 Wallets</a>
-  <a class="cat-btn" href="compare_travel.html">🧳 旅行 Travel</a>
+  <a class="cat-btn" href="compare_accessories.html">飾品</a>
+  <a class="cat-btn" href="compare_bags.html">包包</a>
+  <a class="cat-btn" href="compare_eyewear.html">眼鏡</a>
+  <a class="cat-btn" href="compare_home.html">家居</a>
+  <a class="cat-btn" href="compare_jewellery.html">珠寶</a>
+  <a class="cat-btn active" href="compare_other.html">其他</a>
+  <a class="cat-btn" href="compare_rtw.html">服裝</a>
+  <a class="cat-btn" href="compare_shoes.html">鞋子</a>
+  <a class="cat-btn" href="compare_slg.html">皮夾</a>
+  <a class="cat-btn" href="compare_travel.html">旅行</a>
 </div>
 
 <div class="info-bar">
@@ -85,7 +48,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     <div class="item-info">
         <div class="name">Intrecciato Credit Card Case</div>
         <div class="color">space</div>
-        <div class="prices"><span class="price-tag tw">🇹🇼 NT$14,500</span><span class="price-tag jp">🇯🇵 ¥66,000→NT$12,184</span><span class="price-tag es cheapest">🇪🇸 €350→NT$10,996</span></div>
+        <div class="prices"><span class="price-tag tw">台灣 NT$14,500</span><span class="price-tag jp">日本 ¥66,000→NT$12,184</span><span class="price-tag mo">澳門 MOP$3,600→NT$13,285</span><span class="price-tag es cheapest">西班牙 €350→NT$10,996</span></div>
         <div class="savings">💰 西班牙買省 NT$3,504（-24.2%）</div>
     </div>
 </div>
@@ -94,7 +57,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     <div class="item-info">
         <div class="name">Andiamo Boat Pouch</div>
         <div class="color">fondant</div>
-        <div class="prices"><span class="price-tag tw">🇹🇼 NT$60,000</span><span class="price-tag jp">🇯🇵 ¥286,000→NT$52,796</span><span class="price-tag es cheapest">🇪🇸 €1,500→NT$47,124</span></div>
+        <div class="prices"><span class="price-tag tw">台灣 NT$60,000</span><span class="price-tag jp">日本 ¥286,000→NT$52,796</span><span class="price-tag mo">澳門 MOP$14,900→NT$54,987</span><span class="price-tag es cheapest">西班牙 €1,500→NT$47,124</span></div>
         <div class="savings">💰 西班牙買省 NT$12,876（-21.5%）</div>
     </div>
 </div>
@@ -103,7 +66,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     <div class="item-info">
         <div class="name">Traveler Phone Pouch</div>
         <div class="color">black/brown</div>
-        <div class="prices"><span class="price-tag tw">🇹🇼 NT$72,400</span><span class="price-tag jp">🇯🇵 ¥335,500→NT$61,933</span><span class="price-tag es cheapest">🇪🇸 €1,800→NT$56,549</span></div>
+        <div class="prices"><span class="price-tag tw">台灣 NT$72,400</span><span class="price-tag jp">日本 ¥335,500→NT$61,933</span><span class="price-tag mo">澳門 MOP$18,000→NT$66,427</span><span class="price-tag es cheapest">西班牙 €1,800→NT$56,549</span></div>
         <div class="savings">💰 西班牙買省 NT$15,851（-21.9%）</div>
     </div>
 </div>
@@ -112,7 +75,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     <div class="item-info">
         <div class="name">Dustbag Notte</div>
         <div class="color">fondant</div>
-        <div class="prices"><span class="price-tag tw">🇹🇼 NT$107,600</span><span class="price-tag jp">🇯🇵 ¥526,900→NT$97,266</span><span class="price-tag es cheapest">🇪🇸 €2,800→NT$87,965</span></div>
+        <div class="prices"><span class="price-tag tw">台灣 NT$107,600</span><span class="price-tag jp">日本 ¥526,900→NT$97,266</span><span class="price-tag mo">澳門 MOP$26,700→NT$98,533</span><span class="price-tag es cheapest">西班牙 €2,800→NT$87,965</span></div>
         <div class="savings">💰 西班牙買省 NT$19,635（-18.2%）</div>
     </div>
 </div>
@@ -121,7 +84,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     <div class="item-info">
         <div class="name">Andiamo Clutch</div>
         <div class="color">black/brown</div>
-        <div class="prices"><span class="price-tag tw">🇹🇼 NT$145,600</span><span class="price-tag jp">🇯🇵 ¥709,500→NT$130,974</span><span class="price-tag es cheapest">🇪🇸 €3,700→NT$116,240</span></div>
+        <div class="prices"><span class="price-tag tw">台灣 NT$145,600</span><span class="price-tag jp">日本 ¥709,500→NT$130,974</span><span class="price-tag mo">澳門 MOP$36,150→NT$133,407</span><span class="price-tag es cheapest">西班牙 €3,700→NT$116,240</span></div>
         <div class="savings">💰 西班牙買省 NT$29,360（-20.2%）</div>
     </div>
 </div>
@@ -130,13 +93,21 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     <div class="item-info">
         <div class="name">Maxi Corso</div>
         <div class="color">silica gray</div>
-        <div class="prices"><span class="price-tag tw">🇹🇼 NT$272,600</span><span class="price-tag jp">🇯🇵 ¥1,298,000→NT$239,611</span><span class="price-tag es cheapest">🇪🇸 €6,900→NT$216,772</span></div>
+        <div class="prices"><span class="price-tag tw">台灣 NT$272,600</span><span class="price-tag jp">日本 ¥1,298,000→NT$239,611</span><span class="price-tag mo">澳門 MOP$67,700→NT$249,839</span><span class="price-tag es cheapest">西班牙 €6,900→NT$216,772</span></div>
         <div class="savings">💰 西班牙買省 NT$55,828（-20.5%）</div>
     </div>
 </div>
 </div>
-<div class="footer">
-    資料更新：2026-12-13 21:51 | 匯率來源：exchangerate-api.com | 日本/澳門價格已乘 0.9（退稅）
-</div>
+<footer class="site-foot">資料更新 2026-12-13 23:15 · 匯率來源 exchangerate-api.com · 日本 / 澳門價格已乘 0.9（退稅） · 價格與庫存以官網為準</footer>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(function () {
+    var t = b.textContent; b.textContent = '已複製'; setTimeout(function () { b.textContent = t; }, 1200);
+  });
+});
+</script>
+
 </body>
 </html>

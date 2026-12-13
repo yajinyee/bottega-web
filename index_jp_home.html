@@ -3,87 +3,53 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BV Catalog — 日本 Japan</title>
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #1a1a2e; color: #eee; }
-.header { background: #16213e; padding: 20px; text-align: center; border-bottom: 2px solid #0f3460; }
-.header h1 { font-size: 1.5em; color: #e94560; }
-.header .meta { color: #888; font-size: 0.85em; margin-top: 5px; }
-.nav { display: flex; gap: 10px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; border-bottom: 1px solid #0f3460; }
-.nav a { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.nav a.active { background: #e94560; color: #fff; }
-.tabs { display: flex; gap: 5px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.tab { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.tab.active { background: #e94560; color: #fff; }
-.sub-tabs { display: flex; gap: 5px; padding: 5px 20px 10px; background: #16213e; flex-wrap: wrap; }
-.sub-tab { padding: 5px 12px; border-radius: 15px; text-decoration: none; color: #888; background: #1a1a2e; font-size: 0.8em; }
-.sub-tab.active { background: #533483; color: #fff; }
-.filters { padding: 10px 20px; background: #0f3460; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
-.filters label { color: #aaa; font-size: 0.8em; }
-.filters select { background: #1a1a2e; color: #eee; border: 1px solid #333; padding: 5px 10px; border-radius: 5px; }
-.search-bar { padding: 10px 20px; background: #16213e; border-bottom: 1px solid #0f3460; }
-.search-bar input { width: 100%; max-width: 500px; padding: 10px 15px; border-radius: 25px; border: 1px solid #333; background: #1a1a2e; color: #eee; font-size: 0.9em; outline: none; }
-.search-bar input:focus { border-color: #e94560; }
-.search-bar input::placeholder { color: #666; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 15px; padding: 20px; }
-.card { background: #16213e; border-radius: 10px; overflow: hidden; border: 1px solid #0f3460; cursor: pointer; transition: transform 0.2s; }
-.card:hover { transform: scale(1.02); border-color: #e94560; }
-.card img { width: 100%; height: 200px; object-fit: contain; background: #f5f5f5; }
-.card .info { padding: 12px; }
-.card .name { font-weight: 600; font-size: 0.9em; }
-.card .color { color: #888; font-size: 0.8em; }
-.card .price { color: #e94560; font-weight: 700; margin-top: 5px; }
-.card .date { color: #666; font-size: 0.75em; }
-.card .stores { margin-top: 8px; font-size: 0.75em; }
-.card .stores .available { color: #4caf50; }
-.card .stores .unavailable { color: #666; }
-.cat-header { padding: 15px 20px 5px; font-size: 1.1em; color: #e94560; border-top: 1px solid #0f3460; }
-.stats { text-align: center; padding: 10px; color: #666; font-size: 0.8em; }
-</style>
+<title>BV Catalog — 日本 · Bottega 庫存追蹤</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=3c03b314">
 </head>
-<body>
+<body class="page-catalog">
+<header class="site-top"><div class="wrap"><a class="brand" href="index.html"><b>BOTTEGA</b><span>庫存追蹤</span></a><nav class="nav" aria-label="主選單"><a href="index.html" class="active">商品目錄</a><a href="exclusive_jp.html">各國獨有</a><a href="events.html">活動情報</a><a href="compare.html">比價</a><a href="preorder_tw.html">預購</a><a href="delisted_tw.html">下架</a><a href="bespoke.html">訂製</a></nav></div></header>
+
 <div class="header">
-    <h1>Bottega Veneta Catalog</h1>
-    <div class="meta">快照：2026-12-13 | 商品：1444 | 有庫存資料：0</div>
-</div>
-<div class="nav">
-    <a href="index.html" class="active">📦 商品目錄</a>
-    <a href="delisted_tw.html">🏷️ 下架商品</a>
-    <a href="preorder_tw.html">🔖 預購商品</a>
-    <a href="compare.html">💱 比價</a>
-    <a href="bespoke.html">✨ 訂製服務</a>
+    <div class="eyebrow">Japan · Catalogue</div>
+    <h1>日本官網在架商品</h1>
+    <div class="meta">共 1444 件 · 門市庫存快照 2026-12-13（0 件有資料）</div>
 </div>
 <div class="tabs">
-    <a class="tab " href="index_tw.html">台灣 Taiwan</a>
-    <a class="tab active" href="index_jp.html">日本 Japan</a>
-    <a class="tab " href="index_es.html">西班牙 Spain</a>
+    <a class="tab " href="index_tw.html">台灣</a>
+    <a class="tab active" href="index_jp.html">日本</a>
+    <a class="tab " href="index_es.html">西班牙</a>
+    <a class="tab " href="index_mo.html">澳門</a>
 </div>
 <div class="sub-tabs">
     <a class="sub-tab " href="index_jp.html">全部</a>
-    <a class="sub-tab " href="index_jp_new.html">🆕 新品 New Arrivals (56)</a>
-    <a class="sub-tab " href="index_jp_bags.html">👜 包包 Bags (542)</a>
-    <a class="sub-tab " href="index_jp_shoes.html">👠 鞋子 Shoes (225)</a>
-    <a class="sub-tab " href="index_jp_rtw.html">👗 服裝 Clothing (45)</a>
-    <a class="sub-tab " href="index_jp_slg.html">👛 皮夾 Wallets (237)</a>
-    <a class="sub-tab " href="index_jp_jewellery.html">💎 珠寶 Jewellery (114)</a>
-    <a class="sub-tab " href="index_jp_accessories.html">💍 飾品 Accessories (63)</a>
-    <a class="sub-tab " href="index_jp_eyewear.html">🕶️ 眼鏡 Eyewear (121)</a>
-    <a class="sub-tab " href="index_jp_travel.html">🧳 旅行 Travel (56)</a>
-    <a class="sub-tab active" href="index_jp_home.html">🏠 家居 Home (30)</a>
-    <a class="sub-tab " href="index_jp_other.html">🛍️ 其他 Other (11)</a>
+    <a class="sub-tab " href="index_jp_new.html">新品 (56)</a>
+    <a class="sub-tab " href="index_jp_bags.html">包包 (542)</a>
+    <a class="sub-tab " href="index_jp_shoes.html">鞋子 (225)</a>
+    <a class="sub-tab " href="index_jp_rtw.html">服裝 (45)</a>
+    <a class="sub-tab " href="index_jp_slg.html">皮夾 (237)</a>
+    <a class="sub-tab " href="index_jp_jewellery.html">珠寶 (114)</a>
+    <a class="sub-tab " href="index_jp_accessories.html">飾品 (63)</a>
+    <a class="sub-tab " href="index_jp_eyewear.html">眼鏡 (121)</a>
+    <a class="sub-tab " href="index_jp_travel.html">旅行 (56)</a>
+    <a class="sub-tab active" href="index_jp_home.html">家居 (30)</a>
+    <a class="sub-tab " href="index_jp_other.html">其他 (11)</a>
 </div>
 <div class="search-bar">
   <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色（例：Madison、black、Jodie）" oninput="applyFilters()">
 </div>
 <div class="filters">
   <label>💰 價格：</label>
-  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <span style="color:#888">—</span>
-  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <button onclick="clearFilters()" style="background:#0f3460;color:#aaa;border:none;padding:5px 12px;border-radius:5px;cursor:pointer;font-size:0.8em;">✕ 清除</button>
+  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()">
+  <span class="faint">—</span>
+  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()">
+  <button class="btn-ghost" onclick="clearFilters()">✕ 清除</button>
 </div>
-<div class="cat-header">🏠 家居 Home — 30 件</div>
+<div class="cat-header">家居<small>30 件</small></div>
 <div class="grid">
 <div class="card" data-sizes="" data-name="Mohair And Wool Cushion evergreen/white" data-price="185900" onclick="window.location='product/jp_A00F90V7KG19611.html'">
     <img src="https://bottega-veneta.dam.kering.com/asset/911179a0-30d3-40e9-80cf-d42ddd3ca9be/Thumbnail/A00F90V7KG19611_A.jpg" alt="Mohair And Wool Cushion" loading="lazy">
@@ -464,8 +430,16 @@ function clearFilters() {
 function filterSize(v) { if(document.getElementById('sizeFilter')) document.getElementById('sizeFilter').value=v; applyFilters(); }
 function searchProducts(q) { if(document.getElementById('searchInput')) document.getElementById('searchInput').value=q; applyFilters(); }
 </script>
-<div class="stats">
-    Generated: 2026-12-13 21:46:10 | DB: 99528 KB
-</div>
+<footer class="site-foot">資料更新 2026-12-13 23:10 · 價格與庫存以官網為準</footer>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(function () {
+    var t = b.textContent; b.textContent = '已複製'; setTimeout(function () { b.textContent = t; }, 1200);
+  });
+});
+</script>
+
 </body>
 </html>

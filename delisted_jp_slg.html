@@ -3,77 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BV 下架商品 — 日本 Japan</title>
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee; }
-.header { background: #16213e; padding: 20px; text-align: center; border-bottom: 2px solid #0f3460; }
-.header h1 { font-size: 1.5em; color: #ff9800; }
-.header .meta { color: #888; font-size: 0.85em; margin-top: 5px; }
-.nav { display: flex; gap: 10px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.nav a { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.nav a.active { background: #ff9800; color: #fff; }
-.tabs { display: flex; gap: 5px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.tab { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.tab.active { background: #ff9800; color: #fff; }
-.sub-tabs { display: flex; gap: 5px; padding: 5px 20px 10px; background: #16213e; flex-wrap: wrap; }
-.sub-tab { padding: 5px 12px; border-radius: 15px; text-decoration: none; color: #888; background: #1a1a2e; font-size: 0.8em; }
-.sub-tab.active { background: #533483; color: #fff; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 15px; padding: 20px; }
-.card { background: #16213e; border-radius: 10px; overflow: hidden; border: 1px solid #333; cursor: pointer; opacity: 0.85; transition: opacity 0.2s; }
-.card:hover { opacity: 1; border-color: #ff9800; }
-.card img { width: 100%; height: 200px; object-fit: contain; background: #f5f5f5; filter: grayscale(30%); }
-.card .info { padding: 12px; }
-.card .name { font-weight: 600; font-size: 0.9em; }
-.card .color { color: #888; font-size: 0.8em; }
-.card .price { color: #ff9800; font-weight: 700; margin-top: 5px; }
-.card .dates { margin-top: 8px; font-size: 0.75em; color: #888; }
-.card .delisted-badge { background: #e94560; color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.7em; display: inline-block; margin-top: 5px; }
-.card .outlet-hint { color: #4caf50; font-size: 0.75em; margin-top: 5px; }
-.cat-header { padding: 15px 20px 5px; font-size: 1.1em; color: #ff9800; border-top: 1px solid #0f3460; }
-</style>
+<title>BV 下架商品 — 日本 · Bottega 庫存追蹤</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=3c03b314">
 </head>
-<body>
+<body class="page-delisted">
+<header class="site-top"><div class="wrap"><a class="brand" href="index.html"><b>BOTTEGA</b><span>庫存追蹤</span></a><nav class="nav" aria-label="主選單"><a href="index.html">商品目錄</a><a href="exclusive_jp.html">各國獨有</a><a href="events.html">活動情報</a><a href="compare.html">比價</a><a href="preorder_tw.html">預購</a><a href="delisted_tw.html" class="active">下架</a><a href="bespoke.html">訂製</a></nav></div></header>
+
 <div class="header">
-    <h1>🏷️ 下架商品（Outlet 候選）</h1>
-    <div class="meta">共 1680 件已下架商品 | 下架越久越可能出現在 Outlet</div>
-</div>
-<div class="nav">
-    <a href="index.html">📦 商品目錄</a>
-    <a href="delisted_tw.html" class="active">🏷️ 下架商品</a>
-    <a href="preorder_tw.html">🔖 預購商品</a>
-    <a href="compare.html">💱 比價</a>
-    <a href="bespoke.html">✨ 訂製服務</a>
+    <div class="eyebrow">Delisted · Outlet 候選</div>
+    <h1>日本已下架商品</h1>
+    <div class="meta">共 1680 件 · 下架越久，越可能出現在 Outlet</div>
 </div>
 <div class="tabs">
-    <a class="tab " href="delisted_tw.html">台灣 Taiwan</a>
-    <a class="tab active" href="delisted_jp.html">日本 Japan</a>
-    <a class="tab " href="delisted_es.html">西班牙 Spain</a>
+    <a class="tab " href="delisted_tw.html">台灣</a>
+    <a class="tab active" href="delisted_jp.html">日本</a>
+    <a class="tab " href="delisted_es.html">西班牙</a>
+    <a class="tab " href="delisted_mo.html">澳門</a>
 </div>
 <div class="sub-tabs">
     <a class="sub-tab " href="delisted_jp.html">全部</a>
-    <a class="sub-tab " href="delisted_jp_bags.html">👜 包包 Bags (340)</a>
-    <a class="sub-tab " href="delisted_jp_shoes.html">👠 鞋子 Shoes (259)</a>
-    <a class="sub-tab " href="delisted_jp_rtw.html">👗 服裝 Clothing (210)</a>
-    <a class="sub-tab active" href="delisted_jp_slg.html">👛 皮夾 Wallets (235)</a>
-    <a class="sub-tab " href="delisted_jp_jewellery.html">💎 珠寶 Jewellery (91)</a>
-    <a class="sub-tab " href="delisted_jp_accessories.html">💍 飾品 Accessories (213)</a>
-    <a class="sub-tab " href="delisted_jp_eyewear.html">🕶️ 眼鏡 Eyewear (66)</a>
-    <a class="sub-tab " href="delisted_jp_travel.html">🧳 旅行 Travel (51)</a>
-    <a class="sub-tab " href="delisted_jp_home.html">🏠 家居 Home (214)</a>
-    <a class="sub-tab " href="delisted_jp_other.html">🛍️ 其他 Other (1)</a>
+    <a class="sub-tab " href="delisted_jp_bags.html">包包 (340)</a>
+    <a class="sub-tab " href="delisted_jp_shoes.html">鞋子 (259)</a>
+    <a class="sub-tab " href="delisted_jp_rtw.html">服裝 (210)</a>
+    <a class="sub-tab active" href="delisted_jp_slg.html">皮夾 (235)</a>
+    <a class="sub-tab " href="delisted_jp_jewellery.html">珠寶 (91)</a>
+    <a class="sub-tab " href="delisted_jp_accessories.html">飾品 (213)</a>
+    <a class="sub-tab " href="delisted_jp_eyewear.html">眼鏡 (66)</a>
+    <a class="sub-tab " href="delisted_jp_travel.html">旅行 (51)</a>
+    <a class="sub-tab " href="delisted_jp_home.html">家居 (214)</a>
+    <a class="sub-tab " href="delisted_jp_other.html">其他 (1)</a>
 </div>
-<div class="search-bar" style="padding:10px 20px;background:#16213e;border-bottom:1px solid #0f3460;">
-  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()" style="width:100%;max-width:500px;padding:10px 15px;border-radius:25px;border:1px solid #333;background:#1a1a2e;color:#eee;font-size:0.9em;outline:none;">
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()">
 </div>
-<div class="filters" style="padding:10px 20px;background:#0f3460;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-  <label style="color:#aaa;font-size:0.8em;">💰 原價：</label>
-  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <span style="color:#888">—</span>
-  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <button onclick="clearFilters()" style="background:#1a1a2e;color:#aaa;border:none;padding:5px 12px;border-radius:5px;cursor:pointer;font-size:0.8em;">✕ 清除</button>
+<div class="filters">
+  <label>💰 原價：</label>
+  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()">
+  <span class="faint">—</span>
+  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()">
+  <button class="btn-ghost" onclick="clearFilters()">✕ 清除</button>
 </div>
-<div class="cat-header">👛 皮夾 Wallets — 235 件</div>
+<div class="cat-header">皮夾<small>235 件</small></div>
 <div class="grid">
 <div class="card" data-name="Intrecciato Small Flat Pouch black" data-price="174900" onclick="window.location='product/jp_749919VCPP98425.html'">
     <img src="https://bottega-veneta.dam.kering.com/asset/f62cf5a5-52d2-4450-b6b8-22db8cee4dd4/Thumbnail/749919VCPP98425_A.jpg" alt="Intrecciato Small Flat Pouch" loading="lazy">
@@ -85,7 +60,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 190 天</div>
         <span class="delisted-badge">已下架</span>
         
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥87,450~122,429</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥87,450~122,429</div>
     </div>
 </div>
 <div class="card" data-name="Medium Pouch black" data-price="222200" onclick="window.location='product/jp_742972VCPP98425.html'">
@@ -98,7 +73,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 190 天</div>
         <span class="delisted-badge">已下架</span>
         
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥111,100~155,540</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥111,100~155,540</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet silica gray" data-price="108900" onclick="window.location='product/jp_742330VCPP31743.html'">
@@ -111,7 +86,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 106 天</div>
         <span class="delisted-badge">已下架</span>
         
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Prism Pouch black" data-price="341000" onclick="window.location='product/jp_876093V00108803.html'">
@@ -124,7 +99,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 183 天</div>
         <span class="delisted-badge">已下架</span>
         
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥170,500~238,699</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥170,500~238,699</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Horizontal Card Case bark green/olive oil" data-price="79200" onclick="window.location='product/jp_817397V6TM13809.html'">
@@ -137,7 +112,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 90 天</div>
         <span class="delisted-badge">已下架</span>
         
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥39,600~55,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥39,600~55,440</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Small Bi-Fold Wallet black" data-price="152900" onclick="window.location='product/jp_876351VCPP21019.html'">
@@ -150,7 +125,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 183 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥76,450~107,030</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥76,450~107,030</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Medium Bi-Fold Wallet black" data-price="173800" onclick="window.location='product/jp_876346VCPP21019.html'">
@@ -163,7 +138,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 183 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥86,900~121,659</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥86,900~121,659</div>
     </div>
 </div>
 <div class="card" data-name="Tre Zipped Card Case algae/rock/bone/fondant" data-price="101200" onclick="window.location='product/jp_817735V4IKC2854.html'">
@@ -176,7 +151,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 183 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Tre Zip Around Wallet algae/rock/bone/fondant" data-price="158400" onclick="window.location='product/jp_819387V4IKC2854.html'">
@@ -189,7 +164,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 183 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet black" data-price="108900" onclick="window.location='product/jp_743211V63U11000.html'">
@@ -202,7 +177,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 183 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Bi-Fold Wallet espresso" data-price="108900" onclick="window.location='product/jp_876811V6U302006.html'">
@@ -215,7 +190,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 181 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Zip-Around Wallet mineral" data-price="158400" onclick="window.location='product/jp_A003ADV6U301674.html'">
@@ -228,7 +203,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 181 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Zip-Around Wallet lava red" data-price="158400" onclick="window.location='product/jp_A003ADV6U306546.html'">
@@ -241,7 +216,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 181 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Credit Card Case mineral" data-price="72600" onclick="window.location='product/jp_876803V6U301670.html'">
@@ -254,7 +229,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 181 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥36,300~50,820</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥36,300~50,820</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Zipped Card Case mineral" data-price="96800" onclick="window.location='product/jp_876808V6U301674.html'">
@@ -267,7 +242,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 181 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥48,400~67,760</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥48,400~67,760</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato L-Zipped Card Case black" data-price="96800" onclick="window.location='product/jp_875447VCPP38425.html'">
@@ -280,7 +255,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 176 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥48,400~67,760</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥48,400~67,760</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Zipped Card Case lava red" data-price="96800" onclick="window.location='product/jp_876808V6U306546.html'">
@@ -293,7 +268,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 174 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥48,400~67,760</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥48,400~67,760</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet nocciola/dark barolo" data-price="114400" onclick="window.location='product/jp_742330V2ZL32827.html'">
@@ -306,7 +281,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case nocciola/dark barolo" data-price="72600" onclick="window.location='product/jp_796324V1G142850.html'">
@@ -319,7 +294,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥36,300~50,820</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥36,300~50,820</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case gold" data-price="79200" onclick="window.location='product/jp_796324V5XF18472.html'">
@@ -332,7 +307,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥39,600~55,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥39,600~55,440</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Bi-Fold Wallet neptune" data-price="119900" onclick="window.location='product/jp_796966V2BEA4032.html'">
@@ -345,7 +320,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Zip Around Wallet neptune" data-price="170500" onclick="window.location='product/jp_861796V2BEA4035.html'">
@@ -358,7 +333,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥85,250~119,349</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥85,250~119,349</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet basalt" data-price="151800" onclick="window.location='product/jp_814838V5I511638.html'">
@@ -371,7 +346,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Card Case black/midnight" data-price="79200" onclick="window.location='product/jp_817397V5I411126.html'">
@@ -384,7 +359,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥39,600~55,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥39,600~55,440</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Card Case neptune" data-price="85800" onclick="window.location='product/jp_855493V2BEA4032.html'">
@@ -397,7 +372,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥42,900~60,059</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥42,900~60,059</div>
     </div>
 </div>
 <div class="card" data-name="Getaway Phone Pouch black" data-price="341000" onclick="window.location='product/jp_844067V2HL08803.html'">
@@ -410,7 +385,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥170,500~238,699</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥170,500~238,699</div>
     </div>
 </div>
 <div class="card" data-name="Getaway Phone Pouch midnight" data-price="341000" onclick="window.location='product/jp_844067V2HL04330.html'">
@@ -423,7 +398,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥170,500~238,699</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥170,500~238,699</div>
     </div>
 </div>
 <div class="card" data-name="Getaway Phone Pouch cloudy indigo/shadow" data-price="357500" onclick="window.location='product/jp_826829V6FQ34551.html'">
@@ -436,7 +411,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 172 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥178,750~250,249</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥178,750~250,249</div>
     </div>
 </div>
 <div class="card" data-name="Getaway Phone Pouch dark green" data-price="341000" onclick="window.location='product/jp_844067V2HL03009.html'">
@@ -449,7 +424,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥170,500~238,699</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥170,500~238,699</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Flap Card Case midnight" data-price="148500" onclick="window.location='product/jp_836943VCPP24338.html'">
@@ -462,7 +437,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥74,250~103,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥74,250~103,950</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Tri-Fold Wallet midnight" data-price="167200" onclick="window.location='product/jp_824968VCPP24338.html'">
@@ -475,7 +450,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥83,600~117,039</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥83,600~117,039</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Zipped Card Case basil" data-price="140800" onclick="window.location='product/jp_838846VCPP23780.html'">
@@ -488,7 +463,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥70,400~98,560</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥70,400~98,560</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet nocturnal" data-price="101200" onclick="window.location='product/jp_743211V5I514182.html'">
@@ -501,7 +476,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case midnight/espresso/deep mahogany" data-price="85800" onclick="window.location='product/jp_795612V6K414328.html'">
@@ -514,7 +489,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥42,900~60,059</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥42,900~60,059</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Tri-Fold Wallet emerald green" data-price="119900" onclick="window.location='product/jp_814686VCQC13049.html'">
@@ -527,7 +502,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Business Card Case black/midnight" data-price="102300" onclick="window.location='product/jp_805825V5I411148.html'">
@@ -540,7 +515,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 162 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥51,150~71,610</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥51,150~71,610</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Tri-Fold Wallet black" data-price="167200" onclick="window.location='product/jp_824968VCPP21019.html'">
@@ -553,7 +528,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥83,600~117,039</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥83,600~117,039</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Flap Card Case fondant" data-price="148500" onclick="window.location='product/jp_836943VCPP22190.html'">
@@ -566,7 +541,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥74,250~103,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥74,250~103,950</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Flap Card Case pickle" data-price="148500" onclick="window.location='product/jp_836943VCPP23293.html'">
@@ -579,7 +554,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥74,250~103,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥74,250~103,950</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case deep mahogany/butter yellow" data-price="96800" onclick="window.location='product/jp_806032V1G136164.html'">
@@ -592,7 +567,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥48,400~67,760</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥48,400~67,760</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Business Card Case black" data-price="90200" onclick="window.location='product/jp_814644VCQC48425.html'">
@@ -605,7 +580,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Flip Flap Medium Pouch white/cruise" data-price="167200" onclick="window.location='product/jp_839321V5IO19089.html'">
@@ -618,7 +593,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥83,600~117,039</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥83,600~117,039</div>
     </div>
 </div>
 <div class="card" data-name="Flip Flap Medium Pouch white/scarlet" data-price="167200" onclick="window.location='product/jp_839321V5IO19228.html'">
@@ -631,7 +606,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥83,600~117,039</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥83,600~117,039</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet midnight/espresso/deep mahogany" data-price="119900" onclick="window.location='product/jp_743211V6K414328.html'">
@@ -644,7 +619,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Bi-Fold Wallet nocturnal/blue royal" data-price="108900" onclick="window.location='product/jp_743004VBWD54143.html'">
@@ -657,7 +632,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Bi-Fold Wallet With Coin Purse neptune" data-price="129800" onclick="window.location='product/jp_805654V2BEA4035.html'">
@@ -670,7 +645,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥64,900~90,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥64,900~90,860</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse midnight/espresso/deep mahogany" data-price="129800" onclick="window.location='product/jp_749412V6K414326.html'">
@@ -683,7 +658,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥64,900~90,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥64,900~90,860</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse nocturnal" data-price="108900" onclick="window.location='product/jp_749412V5I514182.html'">
@@ -696,7 +671,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Bi-Fold Wallet grass green" data-price="95700" onclick="window.location='product/jp_841823V0AQ13796.html'">
@@ -709,7 +684,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Tre Bi-Fold Wallet algae/rock/bone/fondant" data-price="101200" onclick="window.location='product/jp_819381V4IKC2829.html'">
@@ -722,7 +697,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet midnight/espresso/deep mahogany" data-price="170500" onclick="window.location='product/jp_814838V6K414326.html'">
@@ -735,7 +710,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥85,250~119,349</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥85,250~119,349</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Long Wallet crocodile" data-price="129800" onclick="window.location='product/jp_749434VCPQ43248.html'">
@@ -748,7 +723,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥64,900~90,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥64,900~90,860</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case black" data-price="79200" onclick="window.location='product/jp_876769V6PC41000.html'">
@@ -761,7 +736,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥39,600~55,440</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥39,600~55,440</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Credit Card Case nocturnal/blue royal" data-price="72600" onclick="window.location='product/jp_748052V5FD14179.html'">
@@ -774,7 +749,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥36,300~50,820</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥36,300~50,820</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Credit Card Case grass green" data-price="47300" onclick="window.location='product/jp_827765V0AQ13791.html'">
@@ -787,7 +762,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥23,650~33,110</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥23,650~33,110</div>
     </div>
 </div>
 <div class="card" data-name="Diago Large Pouch basalt" data-price="341000" onclick="window.location='product/jp_795632V4FV11638.html'">
@@ -800,7 +775,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 160 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥170,500~238,699</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥170,500~238,699</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Medium Bi-Fold Wallet basil" data-price="173800" onclick="window.location='product/jp_876346VCPP23780.html'">
@@ -813,7 +788,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 159 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥86,900~121,659</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥86,900~121,659</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Bi-Fold Wallet deep mahogany/butter yellow" data-price="133100" onclick="window.location='product/jp_749940VCPP66161.html'">
@@ -826,7 +801,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 159 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥66,550~93,170</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥66,550~93,170</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Long Wallet basil" data-price="207900" onclick="window.location='product/jp_836944VCPP23780.html'">
@@ -839,7 +814,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 159 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥103,950~145,530</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥103,950~145,530</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Boat Pouch alabaster" data-price="286000" onclick="window.location='product/jp_876344VCPP09537.html'">
@@ -852,7 +827,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 159 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥143,000~200,200</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥143,000~200,200</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Tri-Fold Wallet basil" data-price="167200" onclick="window.location='product/jp_824968VCPP23780.html'">
@@ -865,7 +840,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 156 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥83,600~117,039</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥83,600~117,039</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case  green tweed/mineral" data-price="96800" onclick="window.location='product/jp_853518V5FC23824.html'">
@@ -878,7 +853,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 156 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥48,400~67,760</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥48,400~67,760</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Credit Card Case emerald green" data-price="66000" onclick="window.location='product/jp_742693VCQC43049.html'">
@@ -891,7 +866,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 153 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥33,000~46,200</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥33,000~46,200</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet green tweed" data-price="114400" onclick="window.location='product/jp_742330V6TU23785.html'">
@@ -904,7 +879,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 131 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet tannin" data-price="108900" onclick="window.location='product/jp_742330VCPP32376.html'">
@@ -917,7 +892,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 131 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case green tweed" data-price="95700" onclick="window.location='product/jp_806032V6TU13785.html'">
@@ -930,7 +905,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 131 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Bi-Fold Wallet fondant" data-price="127600" onclick="window.location='product/jp_749940VCPP22132.html'">
@@ -943,7 +918,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 117 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥63,800~89,320</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥63,800~89,320</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Zip Around Wallet nocturnal/blue royal" data-price="158400" onclick="window.location='product/jp_814649VBWD54143.html'">
@@ -956,7 +931,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 114 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case black" data-price="66000" onclick="window.location='product/jp_635064VCPQ38803.html'">
@@ -969,7 +944,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 114 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥33,000~46,200</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥33,000~46,200</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case midnight/taxi" data-price="96800" onclick="window.location='product/jp_853518V6UF14161.html'">
@@ -982,7 +957,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 114 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥48,400~67,760</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥48,400~67,760</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Vertical Card Case kaki" data-price="60500" onclick="window.location='product/jp_796963V4LQ13347.html'">
@@ -995,7 +970,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 114 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥30,250~42,350</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥30,250~42,350</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Bi-Fold Wallet silica gray" data-price="127600" onclick="window.location='product/jp_749940VCPP21743.html'">
@@ -1008,7 +983,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥63,800~89,320</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥63,800~89,320</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip-Around Wallet petroleum/glacial" data-price="158400" onclick="window.location='product/jp_814674VCPP64279.html'">
@@ -1021,7 +996,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case silica gray" data-price="66000" onclick="window.location='product/jp_796324VCPP31742.html'">
@@ -1034,7 +1009,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 77 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥33,000~46,200</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥33,000~46,200</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Boat Pouch bark green" data-price="286000" onclick="window.location='product/jp_876344VCPP03741.html'">
@@ -1047,7 +1022,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 47 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥143,000~200,200</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥143,000~200,200</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Credit Card Case espresso" data-price="92400" onclick="window.location='product/jp_875459V0HW72006.html'">
@@ -1060,7 +1035,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 46 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,200~64,679</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,200~64,679</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case deep mahogany" data-price="66000" onclick="window.location='product/jp_796324VCPP36146.html'">
@@ -1073,7 +1048,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥33,000~46,200</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥33,000~46,200</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Business Card Case deep mahogany" data-price="90200" onclick="window.location='product/jp_814091VCPP36146.html'">
@@ -1086,7 +1061,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 7 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Prism Pouch alpi green" data-price="297000" onclick="window.location='product/jp_795712V2HL13123.html'">
@@ -1099,7 +1074,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 170 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥148,500~207,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥148,500~207,900</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Pouch With Wristlet alpi green" data-price="297000" onclick="window.location='product/jp_795253V5I503123.html'">
@@ -1112,7 +1087,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 158 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥148,500~207,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥148,500~207,900</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Badge Holder black" data-price="71500" onclick="window.location='product/jp_701460VCQC48425.html'">
@@ -1125,7 +1100,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 134 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Pencil Badge Holder basil" data-price="138600" onclick="window.location='product/jp_875766V0HW73165.html'">
@@ -1138,7 +1113,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 133 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥69,300~97,020</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥69,300~97,020</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Pencil Badge Holder taxi" data-price="138600" onclick="window.location='product/jp_875766V0HW77276.html'">
@@ -1151,7 +1126,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 133 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥69,300~97,020</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥69,300~97,020</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Micro Pouch taxi" data-price="119900" onclick="window.location='product/jp_875452V6VP07275.html'">
@@ -1164,7 +1139,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 133 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Micro Pouch cardinal" data-price="119900" onclick="window.location='product/jp_875452V6VP06268.html'">
@@ -1177,7 +1152,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 21 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Badge Holder On Strap crocodile" data-price="71500" onclick="window.location='product/jp_855187V4L313247.html'">
@@ -1190,7 +1165,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 21 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Badge Holder black" data-price="71500" onclick="window.location='product/jp_785985VCPQ38803.html'">
@@ -1203,7 +1178,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 21 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Badge Holder On Strap fondant" data-price="71500" onclick="window.location='product/jp_855187V4L312113.html'">
@@ -1216,7 +1191,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 21 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⏳ 觀察中</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Boat Pouch blue royal" data-price="279400" onclick="window.location='product/jp_876344V5ZZ44300.html'">
@@ -1229,7 +1204,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 3 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥139,700~195,580</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥139,700~195,580</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Medium Pouch sour" data-price="335500" onclick="window.location='product/jp_876625V0HW09292.html'">
@@ -1242,7 +1217,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 112 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥167,750~234,849</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥167,750~234,849</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet ecru" data-price="108900" onclick="window.location='product/jp_742330VCPP39615.html'">
@@ -1255,7 +1230,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 135 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet basalt/lava red" data-price="114400" onclick="window.location='product/jp_742330V2ZL31657.html'">
@@ -1268,7 +1243,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 135 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case basalt/lava red" data-price="71500" onclick="window.location='product/jp_796324V1G141662.html'">
@@ -1281,7 +1256,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 124 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet black" data-price="101200" onclick="window.location='product/jp_743211VCPQ48803.html'">
@@ -1294,7 +1269,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 124 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Bi-Fold Wallet barolo" data-price="127600" onclick="window.location='product/jp_749940VCPP22247.html'">
@@ -1307,7 +1282,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 111 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥63,800~89,320</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥63,800~89,320</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato L-Zipped Card Case tannin" data-price="95700" onclick="window.location='product/jp_875447VCPP32376.html'">
@@ -1320,7 +1295,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 83 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse dark green" data-price="108900" onclick="window.location='product/jp_749412VCPQ43009.html'">
@@ -1333,7 +1308,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 66 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse space" data-price="108900" onclick="window.location='product/jp_749412VCPQ48838.html'">
@@ -1346,7 +1321,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 66 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse fondant" data-price="108900" onclick="window.location='product/jp_749412V5I512145.html'">
@@ -1359,7 +1334,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 66 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse black / grass" data-price="114400" onclick="window.location='product/jp_749412VCPQ61027.html'">
@@ -1372,7 +1347,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 66 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Long Wallet pickle" data-price="203500" onclick="window.location='product/jp_836944VCPP23293.html'">
@@ -1385,7 +1360,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 104 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥101,750~142,450</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥101,750~142,450</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Wallet Organizer midnight" data-price="239800" onclick="window.location='product/jp_876345VCPP24338.html'">
@@ -1398,7 +1373,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 100 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥119,900~167,860</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥119,900~167,860</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case silver" data-price="77000" onclick="window.location='product/jp_796324V5XF18101.html'">
@@ -1411,7 +1386,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 97 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥38,500~53,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥38,500~53,900</div>
     </div>
 </div>
 <div class="card" data-name="Getaway Phone Pouch cypress" data-price="335500" onclick="window.location='product/jp_826829V2HL03227.html'">
@@ -1424,7 +1399,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 104 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥167,750~234,849</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥167,750~234,849</div>
     </div>
 </div>
 <div class="card" data-name="Getaway Phone Pouch nocturnal" data-price="335500" onclick="window.location='product/jp_826829V2HL04182.html'">
@@ -1437,7 +1412,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 104 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥167,750~234,849</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥167,750~234,849</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse black" data-price="119900" onclick="window.location='product/jp_749412V5XD18803.html'">
@@ -1450,7 +1425,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 104 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet cypress" data-price="163900" onclick="window.location='product/jp_814838V5UH13227.html'">
@@ -1463,7 +1438,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 102 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥81,950~114,729</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥81,950~114,729</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case fondant" data-price="77000" onclick="window.location='product/jp_778031V5UH12145.html'">
@@ -1476,7 +1451,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 56 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥38,500~53,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥38,500~53,900</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Bi-Fold Wallet black/thunder" data-price="114400" onclick="window.location='product/jp_796966V6PD11263.html'">
@@ -1489,7 +1464,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 106 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Bi-Fold Wallet lava red" data-price="108900" onclick="window.location='product/jp_876811V6U306525.html'">
@@ -1502,7 +1477,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 104 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Zipped Card Case espresso" data-price="95700" onclick="window.location='product/jp_876808V6U302008.html'">
@@ -1515,7 +1490,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 104 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Bi-Fold Wallet mineral" data-price="108900" onclick="window.location='product/jp_876811V6U301670.html'">
@@ -1528,7 +1503,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 95 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Zip-Around Wallet black/thunder" data-price="163900" onclick="window.location='product/jp_861796V6PD11263.html'">
@@ -1541,7 +1516,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 95 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥81,950~114,729</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥81,950~114,729</div>
     </div>
 </div>
 <div class="card" data-name="Woven Mycelium Credit Card Case espresso" data-price="71500" onclick="window.location='product/jp_876803V6U302006.html'">
@@ -1554,7 +1529,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 95 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Card Case black/thunder" data-price="77000" onclick="window.location='product/jp_817397V6TM18073.html'">
@@ -1567,7 +1542,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 95 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥38,500~53,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥38,500~53,900</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Bi-Fold Wallet With Coin Purse black/thunder" data-price="119900" onclick="window.location='product/jp_805654V6PD11263.html'">
@@ -1580,7 +1555,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 85 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet midnight/taxi" data-price="108900" onclick="window.location='product/jp_743211V6UF14112.html'">
@@ -1593,7 +1568,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 83 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Business Card Case black/thunder" data-price="101200" onclick="window.location='product/jp_805825V6PD21066.html'">
@@ -1606,7 +1581,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 83 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Flap Card Case dark green" data-price="82500" onclick="window.location='product/jp_749417VCPQ43009.html'">
@@ -1619,7 +1594,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 83 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse midnight/taxi" data-price="114400" onclick="window.location='product/jp_749412V6UF14161.html'">
@@ -1632,7 +1607,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 82 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip-Around Wallet midnight/taxi" data-price="158400" onclick="window.location='product/jp_814838V6UF14161.html'">
@@ -1645,7 +1620,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 79 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Bi-Fold Wallet blue royal" data-price="90200" onclick="window.location='product/jp_841823V0AQ14298.html'">
@@ -1658,7 +1633,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 37 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Business Card Case lapilli/drizzle" data-price="101200" onclick="window.location='product/jp_805825V5I411361.html'">
@@ -1671,7 +1646,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 37 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Flap Card Case midnight/taxi" data-price="90200" onclick="window.location='product/jp_749417V6UF14112.html'">
@@ -1684,7 +1659,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 37 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case midnight/taxi" data-price="71500" onclick="window.location='product/jp_795612V6UF14112.html'">
@@ -1697,7 +1672,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 28 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet deep mahogany/butter yellow" data-price="114400" onclick="window.location='product/jp_742330V2ZL36160.html'">
@@ -1710,7 +1685,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 105 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet taxi" data-price="108900" onclick="window.location='product/jp_742330VCPP37275.html'">
@@ -1723,7 +1698,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 81 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Small Bi-Fold Wallet basil" data-price="151800" onclick="window.location='product/jp_876351VCPP23780.html'">
@@ -1736,7 +1711,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 81 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case taxi" data-price="64900" onclick="window.location='product/jp_796324VCPP37275.html'">
@@ -1749,7 +1724,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 81 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case tannin" data-price="64900" onclick="window.location='product/jp_796324VCPP32376.html'">
@@ -1762,7 +1737,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 75 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case space" data-price="64900" onclick="window.location='product/jp_796324VCPP38837.html'">
@@ -1775,7 +1750,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 75 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Bi-Fold Wallet tannin" data-price="127600" onclick="window.location='product/jp_749940VCPP22376.html'">
@@ -1788,7 +1763,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 53 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥63,800~89,320</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥63,800~89,320</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip-Around Wallet tannin" data-price="151800" onclick="window.location='product/jp_814674VCPP22376.html'">
@@ -1801,7 +1776,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 53 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>⚡ 可能即將進 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case basalt" data-price="64900" onclick="window.location='product/jp_827554V5I511581.html'">
@@ -1814,7 +1789,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 66 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Prism Pouch black" data-price="279400" onclick="window.location='product/jp_795712V2HL18803.html'">
@@ -1827,7 +1802,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 61 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥139,700~195,580</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥139,700~195,580</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Zip Around Wallet black/midnight" data-price="163900" onclick="window.location='product/jp_814680V5I411148.html'">
@@ -1840,7 +1815,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 60 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥81,950~114,729</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥81,950~114,729</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Diagonal Zip Around Wallet dark green" data-price="158400" onclick="window.location='product/jp_818103V57M13009.html'">
@@ -1853,7 +1828,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 60 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case black" data-price="71500" onclick="window.location='product/jp_795612V63U21000.html'">
@@ -1866,7 +1841,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 60 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Diagonal Slim Flap Card Case dark green" data-price="88000" onclick="window.location='product/jp_818102V57M13009.html'">
@@ -1879,7 +1854,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 50 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥44,000~61,599</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥44,000~61,599</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Zipped Card Case space" data-price="90200" onclick="window.location='product/jp_805827V4LQ14028.html'">
@@ -1892,7 +1867,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 50 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case pinecone" data-price="90200" onclick="window.location='product/jp_806032VCPP32355.html'">
@@ -1905,7 +1880,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 50 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet black" data-price="114400" onclick="window.location='product/jp_743211V5XD18803.html'">
@@ -1918,7 +1893,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 50 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Zip Around Wallet emerald green" data-price="151800" onclick="window.location='product/jp_814676VCQC13049.html'">
@@ -1931,7 +1906,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 50 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Long Wallet midnight" data-price="203500" onclick="window.location='product/jp_836944VCPP24338.html'">
@@ -1944,7 +1919,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥101,750~142,450</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥101,750~142,450</div>
     </div>
 </div>
 <div class="card" data-name="Andiamo Flap Card Case barolo" data-price="145200" onclick="window.location='product/jp_836943VCPP22250.html'">
@@ -1957,7 +1932,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥72,600~101,640</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥72,600~101,640</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case nocciola/dark barolo" data-price="95700" onclick="window.location='product/jp_806032V1G132863.html'">
@@ -1970,7 +1945,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case black" data-price="82500" onclick="window.location='product/jp_680613VCPP38425.html'">
@@ -1983,7 +1958,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse black" data-price="114400" onclick="window.location='product/jp_749412V63U18803.html'">
@@ -1996,7 +1971,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet black" data-price="158400" onclick="window.location='product/jp_814838V63U18803.html'">
@@ -2009,7 +1984,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Zip Around Wallet black" data-price="151800" onclick="window.location='product/jp_708612VBWD28803.html'">
@@ -2022,7 +1997,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Long Wallet midnight/basalt" data-price="133100" onclick="window.location='product/jp_749434VCPQ64364.html'">
@@ -2035,7 +2010,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥66,550~93,170</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥66,550~93,170</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case black" data-price="77000" onclick="window.location='product/jp_795612V5XD18803.html'">
@@ -2048,7 +2023,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥38,500~53,900</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥38,500~53,900</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Business Card Case black" data-price="95700" onclick="window.location='product/jp_814657V63U48803.html'">
@@ -2061,7 +2036,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Zipped Card Case black" data-price="90200" onclick="window.location='product/jp_853519VBWD38803.html'">
@@ -2074,7 +2049,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Pouch With Wristlet crocodile" data-price="279400" onclick="window.location='product/jp_795253V2HL13248.html'">
@@ -2087,7 +2062,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥139,700~195,580</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥139,700~195,580</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Pouch With Wristlet crocodile" data-price="315700" onclick="window.location='product/jp_777390V2HL13248.html'">
@@ -2100,7 +2075,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥157,850~220,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥157,850~220,990</div>
     </div>
 </div>
 <div class="card" data-name="Diago Medium Pouch limestone/natural" data-price="295900" onclick="window.location='product/jp_795119V5R902822.html'">
@@ -2113,7 +2088,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 48 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥147,950~207,130</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥147,950~207,130</div>
     </div>
 </div>
 <div class="card" data-name="Dustbag  deep mahogany" data-price="464200" onclick="window.location='product/jp_868505V5KD06149.html'">
@@ -2126,7 +2101,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 35 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥232,100~324,940</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥232,100~324,940</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet nocturnal" data-price="151800" onclick="window.location='product/jp_814838V5I514182.html'">
@@ -2139,7 +2114,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 2 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Long Wallet fondant" data-price="138600" onclick="window.location='product/jp_749436VCPQ42145.html'">
@@ -2152,7 +2127,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 2 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥69,300~97,020</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥69,300~97,020</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Prism Pouch crocodile" data-price="279400" onclick="window.location='product/jp_795712V2HL13248.html'">
@@ -2165,7 +2140,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 2 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥139,700~195,580</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥139,700~195,580</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet midnight/basalt" data-price="108900" onclick="window.location='product/jp_743211VCPQ64364.html'">
@@ -2178,7 +2153,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 68 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Bi-Fold Wallet dark green" data-price="101200" onclick="window.location='product/jp_743211VCPQ43009.html'">
@@ -2191,7 +2166,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 57 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet crocodile" data-price="151800" onclick="window.location='product/jp_814838VCPQ43248.html'">
@@ -2204,7 +2179,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 57 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet midnight/basalt" data-price="158400" onclick="window.location='product/jp_814838VCPQ64364.html'">
@@ -2217,7 +2192,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 57 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥79,200~110,880</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥79,200~110,880</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Credit Card Case dark green" data-price="64900" onclick="window.location='product/jp_743209VCPQ33009.html'">
@@ -2230,7 +2205,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 57 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥32,450~45,430</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥32,450~45,430</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Pouch black" data-price="141900" onclick="window.location='product/jp_785983V2HL08803.html'">
@@ -2243,7 +2218,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 47 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥70,950~99,330</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥70,950~99,330</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse crocodile" data-price="108900" onclick="window.location='product/jp_749412VCPQ43248.html'">
@@ -2256,7 +2231,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 45 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet With Coin Purse basalt" data-price="108900" onclick="window.location='product/jp_749412V5I511638.html'">
@@ -2269,7 +2244,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 45 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Slim Bi-Fold Wallet black" data-price="82500" onclick="window.location='product/jp_749400VCPQ48803.html'">
@@ -2282,7 +2257,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 45 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Bi-Fold Wallet With Coin Purse nocturnal/blue royal" data-price="114400" onclick="window.location='product/jp_749455VBWD54143.html'">
@@ -2295,7 +2270,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 45 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Flap Card Case space" data-price="82500" onclick="window.location='product/jp_749417VCPQ48838.html'">
@@ -2308,7 +2283,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 45 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet midnight/basalt" data-price="90200" onclick="window.location='product/jp_749400VCPQ64364.html'">
@@ -2321,7 +2296,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 44 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zip Around Wallet fondant" data-price="151800" onclick="window.location='product/jp_814838V5I512145.html'">
@@ -2334,7 +2309,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 41 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥75,900~106,260</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥75,900~106,260</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Bi-Fold Wallet dark barolo" data-price="108900" onclick="window.location='product/jp_796966V4LQ22263.html'">
@@ -2347,7 +2322,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 53 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Small L Zip Bi-Fold alpi green/basalt" data-price="108900" onclick="window.location='product/jp_775546VCPQ63349.html'">
@@ -2360,7 +2335,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 63 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Bi-Fold Wallet ecru/alpi green" data-price="119900" onclick="window.location='product/jp_742330V6IH29622.html'">
@@ -2373,7 +2348,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 40 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Solstice Small Bi-Fold Wallet emerald green" data-price="124300" onclick="window.location='product/jp_788055V4R413050.html'">
@@ -2386,7 +2361,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 61 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥62,150~87,010</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥62,150~87,010</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Bi-Fold Wallet basalt" data-price="101200" onclick="window.location='product/jp_743211V5I511581.html'">
@@ -2399,7 +2374,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 61 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Solstice Medium Bi-Fold Wallet emerald green" data-price="141900" onclick="window.location='product/jp_806078V4R413050.html'">
@@ -2412,7 +2387,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 50 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥70,950~99,330</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥70,950~99,330</div>
     </div>
 </div>
 <div class="card" data-name="Solstice Business Card Case nocturnal" data-price="108900" onclick="window.location='product/jp_810596V4R414184.html'">
@@ -2425,7 +2400,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 40 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Flap Card Case fondant" data-price="82500" onclick="window.location='product/jp_749417V5I512145.html'">
@@ -2438,7 +2413,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 40 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato L-Zippered Card Holder On Strap black" data-price="114400" onclick="window.location='product/jp_775544VCPQ38803.html'">
@@ -2451,7 +2426,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 40 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥57,200~80,080</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥57,200~80,080</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Tri-Fold Wallet black" data-price="119900" onclick="window.location='product/jp_741731VCPP28425.html'">
@@ -2464,7 +2439,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 40 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥59,950~83,930</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥59,950~83,930</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Bi-Fold Wallet fondant/nocciola" data-price="108900" onclick="window.location='product/jp_743004VBWD52794.html'">
@@ -2477,7 +2452,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 40 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Square Zip Around Wallet abyss" data-price="82500" onclick="window.location='product/jp_817741V0AQ14152.html'">
@@ -2490,7 +2465,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 40 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Small Bi-Fold Wallet travertine" data-price="108900" onclick="window.location='product/jp_742698VCQC42916.html'">
@@ -2503,7 +2478,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Solstice Phone Pouch nocturnal" data-price="198000" onclick="window.location='product/jp_805975V4R424184.html'">
@@ -2516,7 +2491,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥99,000~138,600</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥99,000~138,600</div>
     </div>
 </div>
 <div class="card" data-name="Solstice Phone Pouch ecru" data-price="198000" onclick="window.location='product/jp_805975V4R429614.html'">
@@ -2529,7 +2504,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥99,000~138,600</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥99,000~138,600</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Bi-Fold Wallet cypress" data-price="90200" onclick="window.location='product/jp_841823V0AQ13227.html'">
@@ -2542,7 +2517,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Bi-Fold Wallet camping" data-price="90200" onclick="window.location='product/jp_841823V0AQ13203.html'">
@@ -2555,7 +2530,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Square Zip Around Wallet cypress" data-price="82500" onclick="window.location='product/jp_817741V0AQ13227.html'">
@@ -2568,7 +2543,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Compact Zip Around Wallet camping" data-price="82500" onclick="window.location='product/jp_817741V0AQ13203.html'">
@@ -2581,7 +2556,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Square Zip Around Wallet abyss/cypress" data-price="95700" onclick="window.location='product/jp_817741VCPQ53262.html'">
@@ -2594,7 +2569,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Bi-Fold Wallet ardoise/cypress" data-price="108900" onclick="window.location='product/jp_743004VBWD52073.html'">
@@ -2607,7 +2582,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Tiny Tri-Fold Wallet black" data-price="101200" onclick="window.location='product/jp_751146VCPQ38803.html'">
@@ -2620,7 +2595,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥50,600~70,840</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥50,600~70,840</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp North/South Compact Zip Around Wallet matcha" data-price="112200" onclick="window.location='product/jp_749426V0AQ12485.html'">
@@ -2633,7 +2608,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥56,100~78,540</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥56,100~78,540</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Stamp Zip Around Wallet cypress" data-price="136400" onclick="window.location='product/jp_832904V0AQ13227.html'">
@@ -2646,7 +2621,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥68,200~95,480</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥68,200~95,480</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Diagonal Credit Card Case nocturnal" data-price="93500" onclick="window.location='product/jp_845139V57M64185.html'">
@@ -2659,7 +2634,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥46,750~65,449</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥46,750~65,449</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Credit Card Case fondant/nocciola" data-price="71500" onclick="window.location='product/jp_748052V5FD12797.html'">
@@ -2672,7 +2647,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥35,750~50,050</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥35,750~50,050</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Business Card Case space" data-price="95700" onclick="window.location='product/jp_805825V4LQ14028.html'">
@@ -2685,7 +2660,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Business Card Case dark barolo" data-price="95700" onclick="window.location='product/jp_805825V4LQ12263.html'">
@@ -2698,7 +2673,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Piccolo Business Card Case neptune" data-price="108900" onclick="window.location='product/jp_805825V2BEA4035.html'">
@@ -2711,7 +2686,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Business Card Case parakeet" data-price="90200" onclick="window.location='product/jp_679849VBWD33724.html'">
@@ -2724,7 +2699,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Flap Card Case parakeet" data-price="82500" onclick="window.location='product/jp_748053VBWD23724.html'">
@@ -2737,7 +2712,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥41,250~57,749</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥41,250~57,749</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Flap Card Case black" data-price="90200" onclick="window.location='product/jp_749417V63U11000.html'">
@@ -2750,7 +2725,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Zipped Card Case  midnight/basalt" data-price="95700" onclick="window.location='product/jp_853518V5FC24370.html'">
@@ -2763,7 +2738,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥47,850~66,990</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥47,850~66,990</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Flat Pouch abyss/cypress" data-price="258500" onclick="window.location='product/jp_607479VCPQ53262.html'">
@@ -2776,7 +2751,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥129,250~180,950</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥129,250~180,950</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Flat Pouch nocturnal/blue royal" data-price="295900" onclick="window.location='product/jp_649616VBWD54143.html'">
@@ -2789,7 +2764,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥147,950~207,130</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥147,950~207,130</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Flat Pouch ardoise/cypress" data-price="295900" onclick="window.location='product/jp_649616VBWD52073.html'">
@@ -2802,7 +2777,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥147,950~207,130</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥147,950~207,130</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Teen Zipped Pouch dark praline/white" data-price="154000" onclick="window.location='product/jp_776595V5UC09774.html'">
@@ -2815,7 +2790,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥77,000~107,800</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥77,000~107,800</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Small Zipped Pouch cobalt/white" data-price="170500" onclick="window.location='product/jp_765800V5UC04294.html'">
@@ -2828,7 +2803,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥85,250~119,349</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥85,250~119,349</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Zipped Pouch barolo/white" data-price="198000" onclick="window.location='product/jp_765809V5UC02163.html'">
@@ -2841,7 +2816,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 38 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥99,000~138,600</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥99,000~138,600</div>
     </div>
 </div>
 <div class="card" data-name="Traveler Phone Pouch fondant" data-price="279400" onclick="window.location='product/jp_844018V2HL02145.html'">
@@ -2854,7 +2829,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 31 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥139,700~195,580</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥139,700~195,580</div>
     </div>
 </div>
 <div class="card" data-name="Cassette Zipped Card Case fondant" data-price="90200" onclick="window.location='product/jp_651393VCQC42132.html'">
@@ -2867,7 +2842,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 31 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥45,100~63,139</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥45,100~63,139</div>
     </div>
 </div>
 <div class="card" data-name="Small Cassette Bi-Fold Zip Wallet parakeet" data-price="108900" onclick="window.location='product/jp_742698VCQC43722.html'">
@@ -2880,7 +2855,7 @@ body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee;
         <div class="dates">🕐 在架 19 天</div>
         <span class="delisted-badge">已下架</span>
         <div class='outlet-hint'>🔥 極可能已在 Outlet</div>
-        <div style='color:#ff9800;font-size:0.75em;margin-top:3px'>💡 Outlet 預估：¥54,450~76,230</div>
+        <div class='outlet-hint'>💡 Outlet 預估：¥54,450~76,230</div>
     </div>
 </div>
 <div class="card" data-name="Intrecciato Medium Bi-Fold Wallet blue venezia" data-price="0" onclick="window.location='product/jp_749940VCPP24019.html'">
@@ -3158,5 +3133,15 @@ function clearFilters() {
     ['searchInput','priceMin','priceMax'].forEach(id => { const el = document.getElementById(id); if(el) el.value=''; });
     applyFilters();
 }
+</script>
+<footer class="site-foot">資料更新 2026-12-13 23:15 · 價格與庫存以官網為準</footer>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(function () {
+    var t = b.textContent; b.textContent = '已複製'; setTimeout(function () { b.textContent = t; }, 1200);
+  });
+});
 </script>
 </body></html>

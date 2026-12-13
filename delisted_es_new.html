@@ -3,75 +3,50 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BV 下架商品 — 西班牙 Spain</title>
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee; }
-.header { background: #16213e; padding: 20px; text-align: center; border-bottom: 2px solid #0f3460; }
-.header h1 { font-size: 1.5em; color: #ff9800; }
-.header .meta { color: #888; font-size: 0.85em; margin-top: 5px; }
-.nav { display: flex; gap: 10px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.nav a { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.nav a.active { background: #ff9800; color: #fff; }
-.tabs { display: flex; gap: 5px; padding: 10px 20px; background: #16213e; flex-wrap: wrap; }
-.tab { padding: 8px 16px; border-radius: 20px; text-decoration: none; color: #aaa; background: #0f3460; font-size: 0.85em; }
-.tab.active { background: #ff9800; color: #fff; }
-.sub-tabs { display: flex; gap: 5px; padding: 5px 20px 10px; background: #16213e; flex-wrap: wrap; }
-.sub-tab { padding: 5px 12px; border-radius: 15px; text-decoration: none; color: #888; background: #1a1a2e; font-size: 0.8em; }
-.sub-tab.active { background: #533483; color: #fff; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 15px; padding: 20px; }
-.card { background: #16213e; border-radius: 10px; overflow: hidden; border: 1px solid #333; cursor: pointer; opacity: 0.85; transition: opacity 0.2s; }
-.card:hover { opacity: 1; border-color: #ff9800; }
-.card img { width: 100%; height: 200px; object-fit: contain; background: #f5f5f5; filter: grayscale(30%); }
-.card .info { padding: 12px; }
-.card .name { font-weight: 600; font-size: 0.9em; }
-.card .color { color: #888; font-size: 0.8em; }
-.card .price { color: #ff9800; font-weight: 700; margin-top: 5px; }
-.card .dates { margin-top: 8px; font-size: 0.75em; color: #888; }
-.card .delisted-badge { background: #e94560; color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.7em; display: inline-block; margin-top: 5px; }
-.card .outlet-hint { color: #4caf50; font-size: 0.75em; margin-top: 5px; }
-.cat-header { padding: 15px 20px 5px; font-size: 1.1em; color: #ff9800; border-top: 1px solid #0f3460; }
-</style>
+<title>BV 下架商品 — 西班牙 · Bottega 庫存追蹤</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=3c03b314">
 </head>
-<body>
+<body class="page-delisted">
+<header class="site-top"><div class="wrap"><a class="brand" href="index.html"><b>BOTTEGA</b><span>庫存追蹤</span></a><nav class="nav" aria-label="主選單"><a href="index.html">商品目錄</a><a href="exclusive_jp.html">各國獨有</a><a href="events.html">活動情報</a><a href="compare.html">比價</a><a href="preorder_tw.html">預購</a><a href="delisted_tw.html" class="active">下架</a><a href="bespoke.html">訂製</a></nav></div></header>
+
 <div class="header">
-    <h1>🏷️ 下架商品（Outlet 候選）</h1>
-    <div class="meta">共 1579 件已下架商品 | 下架越久越可能出現在 Outlet</div>
-</div>
-<div class="nav">
-    <a href="index.html">📦 商品目錄</a>
-    <a href="delisted_tw.html" class="active">🏷️ 下架商品</a>
-    <a href="preorder_tw.html">🔖 預購商品</a>
-    <a href="compare.html">💱 比價</a>
-    <a href="bespoke.html">✨ 訂製服務</a>
+    <div class="eyebrow">Delisted · Outlet 候選</div>
+    <h1>西班牙已下架商品</h1>
+    <div class="meta">共 1579 件 · 下架越久，越可能出現在 Outlet</div>
 </div>
 <div class="tabs">
-    <a class="tab " href="delisted_tw.html">台灣 Taiwan</a>
-    <a class="tab " href="delisted_jp.html">日本 Japan</a>
-    <a class="tab active" href="delisted_es.html">西班牙 Spain</a>
+    <a class="tab " href="delisted_tw.html">台灣</a>
+    <a class="tab " href="delisted_jp.html">日本</a>
+    <a class="tab active" href="delisted_es.html">西班牙</a>
+    <a class="tab " href="delisted_mo.html">澳門</a>
 </div>
 <div class="sub-tabs">
     <a class="sub-tab " href="delisted_es.html">全部</a>
-    <a class="sub-tab " href="delisted_es_bags.html">👜 包包 Bags (324)</a>
-    <a class="sub-tab " href="delisted_es_shoes.html">👠 鞋子 Shoes (246)</a>
-    <a class="sub-tab " href="delisted_es_rtw.html">👗 服裝 Clothing (169)</a>
-    <a class="sub-tab " href="delisted_es_slg.html">👛 皮夾 Wallets (169)</a>
-    <a class="sub-tab " href="delisted_es_jewellery.html">💎 珠寶 Jewellery (86)</a>
-    <a class="sub-tab " href="delisted_es_accessories.html">💍 飾品 Accessories (205)</a>
-    <a class="sub-tab " href="delisted_es_eyewear.html">🕶️ 眼鏡 Eyewear (63)</a>
-    <a class="sub-tab " href="delisted_es_travel.html">🧳 旅行 Travel (44)</a>
-    <a class="sub-tab " href="delisted_es_home.html">🏠 家居 Home (272)</a>
-    <a class="sub-tab " href="delisted_es_other.html">🛍️ 其他 Other (1)</a>
+    <a class="sub-tab " href="delisted_es_bags.html">包包 (324)</a>
+    <a class="sub-tab " href="delisted_es_shoes.html">鞋子 (246)</a>
+    <a class="sub-tab " href="delisted_es_rtw.html">服裝 (169)</a>
+    <a class="sub-tab " href="delisted_es_slg.html">皮夾 (169)</a>
+    <a class="sub-tab " href="delisted_es_jewellery.html">珠寶 (86)</a>
+    <a class="sub-tab " href="delisted_es_accessories.html">飾品 (205)</a>
+    <a class="sub-tab " href="delisted_es_eyewear.html">眼鏡 (63)</a>
+    <a class="sub-tab " href="delisted_es_travel.html">旅行 (44)</a>
+    <a class="sub-tab " href="delisted_es_home.html">家居 (272)</a>
+    <a class="sub-tab " href="delisted_es_other.html">其他 (1)</a>
 </div>
-<div class="search-bar" style="padding:10px 20px;background:#16213e;border-bottom:1px solid #0f3460;">
-  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()" style="width:100%;max-width:500px;padding:10px 15px;border-radius:25px;border:1px solid #333;background:#1a1a2e;color:#eee;font-size:0.9em;outline:none;">
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="🔍 搜尋商品名稱、顏色" oninput="applyFilters()">
 </div>
-<div class="filters" style="padding:10px 20px;background:#0f3460;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-  <label style="color:#aaa;font-size:0.8em;">💰 原價：</label>
-  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <span style="color:#888">—</span>
-  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()" style="width:100px;background:#1a1a2e;color:#eee;border:1px solid #333;padding:5px 8px;border-radius:5px;">
-  <button onclick="clearFilters()" style="background:#1a1a2e;color:#aaa;border:none;padding:5px 12px;border-radius:5px;cursor:pointer;font-size:0.8em;">✕ 清除</button>
+<div class="filters">
+  <label>💰 原價：</label>
+  <input type="number" id="priceMin" placeholder="最低" min="0" step="1000" oninput="applyFilters()">
+  <span class="faint">—</span>
+  <input type="number" id="priceMax" placeholder="最高" min="0" step="1000" oninput="applyFilters()">
+  <button class="btn-ghost" onclick="clearFilters()">✕ 清除</button>
 </div>
 
 <script>
@@ -100,5 +75,15 @@ function clearFilters() {
     ['searchInput','priceMin','priceMax'].forEach(id => { const el = document.getElementById(id); if(el) el.value=''; });
     applyFilters();
 }
+</script>
+<footer class="site-foot">資料更新 2026-12-13 23:15 · 價格與庫存以官網為準</footer>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(function () {
+    var t = b.textContent; b.textContent = '已複製'; setTimeout(function () { b.textContent = t; }, 1200);
+  });
+});
 </script>
 </body></html>
