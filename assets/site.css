@@ -244,6 +244,21 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: .01em;
   border-radius: var(--r-sm); padding: 0 6px; cursor: pointer; }
 .sku button:hover { color: var(--text); border-color: var(--faint); }
 .also { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 4px; }
+.ask { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.sku.ask { font-family: inherit; gap: 6px; margin-top: 2px; }
+.check { display: inline-flex; gap: 6px; align-items: center; padding: 8px 0 0 2px; font-size: .86rem; color: var(--muted); cursor: pointer; }
+.search-bar input:not([type=checkbox]) { margin-right: 14px; }
+.search-bar .check input { width: auto; accent-color: var(--accent); }
+.store-dir { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 16px; font-size: .88rem; }
+.store-dir summary { cursor: pointer; font-weight: 600; }
+.store-dir summary small { color: var(--faint); font-weight: 400; margin-left: 6px; }
+.store-dir > .muted { margin: 8px 0 12px; }
+.store-cities { columns: 3 260px; column-gap: 28px; }
+.store-city { break-inside: avoid; margin-bottom: 14px; }
+.store-city h3 { font-size: .95rem; margin-bottom: 4px; }
+.store-city ul { list-style: none; padding: 0; margin: 0; }
+.store-city li { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.store-city a { color: var(--accent); text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .card .links { display: flex; gap: 10px; margin-top: 6px; font-size: .78rem; }
 .card .links a { color: var(--accent); text-decoration: none; } .card .links a:hover { text-decoration: underline; }
 @media (max-width: 560px) {
