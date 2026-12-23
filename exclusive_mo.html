@@ -9,23 +9,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=3c03b314">
+<link rel="stylesheet" href="assets/site.css?v=7f76fc02">
 </head>
 <body class="page-exclusive">
 <header class="site-top"><div class="wrap"><a class="brand" href="index.html"><b>BOTTEGA</b><span>庫存追蹤</span></a><nav class="nav" aria-label="主選單"><a href="index.html">商品目錄</a><a href="exclusive_jp.html" class="active">各國獨有</a><a href="events.html">活動情報</a><a href="compare.html">比價</a><a href="preorder_tw.html">預購</a><a href="delisted_tw.html">下架</a><a href="bespoke.html">訂製</a></nav></div></header>
 <div class="header">
     <div class="eyebrow">Not in Taiwan · Macau</div>
     <h1>澳門有、台灣官網沒有</h1>
-    <div class="meta">共 0 款，其中 0 款台灣完全沒有這個型號 · 台幣以即時匯率換算 · 調貨請複製 SKU</div>
+    <div class="meta">共 0 款，官網有貨 0 款；其中 0 款台灣完全沒有這個型號 · 台幣以即時匯率換算 · 調貨可複製詢問文字給門市</div>
 </div>
-<div class="tabs"><a class="tab" href="exclusive_jp.html">日本<small>28</small></a><a class="tab" href="exclusive_es.html">西班牙<small>64</small></a><a class="tab active" href="exclusive_mo.html">澳門<small>0</small></a></div>
-<div class="search-bar"><input type="text" id="searchInput" placeholder="搜尋名稱、顏色或 SKU" oninput="applyFilters()"></div>
+<div class="tabs"><a class="tab" href="exclusive_jp.html">日本<small>28</small></a><a class="tab" href="exclusive_es.html">西班牙<small>16</small></a><a class="tab active" href="exclusive_mo.html">澳門<small>0</small></a></div>
+<div class="section"><details class="store-dir"><summary>澳門門市電話<small>3 家</small></summary><p class="muted">官網門市資料，2026-05-22 更新。官網不公開單一門市的庫存，調貨請附上商品編號詢問。</p><div class="store-cities"><div class="store-city"><h3>Macau</h3><ul><li><span>Four Seasons</span><a href="tel:+85328818221">+85328818221</a></li><li><span>Galaxy</span><a href="tel:+85328823676">+85328823676</a></li><li><span>Londoner</span><a href="tel:+85328852911">+85328852911</a></li></ul></div></div></details></div>
+<div class="search-bar"><input type="text" id="searchInput" placeholder="搜尋名稱、顏色或 SKU" oninput="applyFilters()"><label class="check"><input type="checkbox" id="stockOnly" onchange="applyFilters()"> 只看官網有貨</label></div>
 <div class="section"><div class="empty">目前澳門官網在架商品，台灣官網都有。</div></div><script>
 function applyFilters() {
   var q = (document.getElementById('searchInput').value || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
+  var only = document.getElementById('stockOnly').checked;
   document.querySelectorAll('.card').forEach(function (c) {
     var t = (c.dataset.name || '').toLowerCase();
-    c.style.display = q.every(function (k) { return t.indexOf(k) >= 0; }) ? '' : 'none';
+    var ok = q.every(function (k) { return t.indexOf(k) >= 0; }) && (!only || c.dataset.stock === 'instock');
+    c.style.display = ok ? '' : 'none';
   });
   document.querySelectorAll('.cat-header').forEach(function (h) {
     var g = h.nextElementSibling, n = g ? g.querySelectorAll('.card:not([style*="none"])').length : 0;
@@ -33,7 +36,7 @@ function applyFilters() {
   });
 }
 </script>
-<footer class="site-foot">資料更新 2026-12-23 15:01 · 同 SKU（款式 + 材質 + 顏色）比對台灣官網 · 價格與庫存以官網為準</footer>
+<footer class="site-foot">資料更新 2026-12-23 21:55 · 同 SKU（款式 + 材質 + 顏色）比對台灣官網 · 價格與庫存以官網為準</footer>
 <script>
 document.addEventListener('click', function (e) {
   var b = e.target.closest('[data-copy]'); if (!b) return;
